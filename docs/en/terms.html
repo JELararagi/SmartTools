@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartTools Terms of Service — SmartTools</title>
+<meta name="description" content="SmartTools Terms of Service">
+<style>
+:root{--bg:#f7f6f2;--fg:#23262b;--muted:#5b616b;--card:#ffffff;--line:#d9d6cf;--accent:#2d5d8a;--accent2:#e8eff6;--red:#c62828;--warn:#fbeaea;--note:#fff6e0;--tip:#e9f4ec;--code:#eceae4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1b1d21;--fg:#e6e6e3;--muted:#a5abb4;--card:#24272c;--line:#3a3e45;--accent:#8db8e0;--accent2:#22303d;--red:#ef7a7a;--warn:#3a2526;--note:#3a3222;--tip:#213328;--code:#2e3137}}
+:root[data-theme="dark"]{--bg:#1b1d21;--fg:#e6e6e3;--muted:#a5abb4;--card:#24272c;--line:#3a3e45;--accent:#8db8e0;--accent2:#22303d;--red:#ef7a7a;--warn:#3a2526;--note:#3a3222;--tip:#213328;--code:#2e3137}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65}
+main{max-width:1080px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:2.1em;margin:.2em 0;line-height:1.3}
+h2{font-size:1.55em;margin:2.4em 0 .6em;padding:.35em .6em;border-left:8px solid var(--accent);background:var(--accent2);border-radius:4px}
+h3{font-size:1.25em;margin:1.8em 0 .5em;padding-bottom:.2em;border-bottom:2px solid var(--line)}
+h4{font-size:1.12em;margin:0 0 .3em;color:var(--accent)}
+a{color:var(--accent)}
+code{background:var(--code);padding:.05em .35em;border-radius:3px;font-size:.88em;word-break:break-all}
+kbd{border:1px solid var(--line);border-bottom-width:3px;border-radius:4px;padding:0 .4em;background:var(--card);font-size:.9em}
+.cover{padding:32px 24px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:bold;margin:0}.sub{color:var(--muted);margin:0}.lead{font-size:1.05em}
+.tocbox{margin-top:20px;padding:12px 24px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.tocbox h2{margin:.4em 0;background:none;border:none;padding:0}
+.toc{columns:2;column-gap:32px;padding-left:1.2em;margin:0;list-style:none}.toc li{break-inside:avoid}
+@media (max-width:700px){.toc{columns:1}}
+figure{margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+figure img{display:block;width:100%;height:auto;border-radius:4px;cursor:zoom-in}
+figure.narrow{max-width:300px}
+figcaption{font-size:.88em;color:var(--muted);margin-top:6px;line-height:1.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:start}
+@media (max-width:700px){.pair,.trio{grid-template-columns:1fr}}
+.side{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+.ba{margin:10px 0}
+.change{margin:4px 0 0;padding:.4em .8em;background:var(--accent2);border-radius:6px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.what{margin:.2em 0 .5em}
+.where{margin:.3em 0}.where span{display:inline-block;background:var(--accent);color:var(--bg);font-weight:bold;font-size:.82em;padding:0 .6em;border-radius:3px;margin-right:.6em}
+.steps{padding-left:1.6em}.steps li{margin:.25em 0}.steps.big li{margin:.6em 0}
+.box{display:flex;gap:12px;padding:10px 14px;border-radius:8px;margin:12px 0}
+.box>b{flex:0 0 auto;font-size:.85em;padding:.1em .6em;border-radius:3px;height:fit-content;color:#fff}
+.box.note{background:var(--note)}.box.note>b{background:#b7791f}
+.box.tip{background:var(--tip)}.box.tip>b{background:#2f7d4a}
+.box.warn{background:var(--warn)}.box.warn>b{background:#c62828}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92em}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+th{background:var(--accent2)}
+td.num{white-space:nowrap}
+.sha{font-size:.78em}
+table.mini{margin:8px 0}
+.tag{font-size:.8em;font-weight:bold;padding:.05em .5em;border-radius:3px;color:#fff;white-space:nowrap}
+
+.c-r{color:#5d6fe0;font-weight:bold}.c-l{color:#e07a1f;font-weight:bold}.c-x{color:#1aa5a5;font-weight:bold}
+.chapterlead{font-size:1.05em;padding:.6em 1em;border-left:4px solid var(--line)}
+dl.faq dt,dl.gloss dt{font-weight:bold;margin-top:1em;color:var(--accent)}
+dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
+.can li{margin:.3em 0}
+.foot{color:var(--muted);text-align:center;margin-top:3em}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:16px}
+#lb img{max-width:100%;max-height:100%;border-radius:4px}
+#lb.on{display:flex}
+.themebtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:20px;padding:6px 12px;font-size:.85em;cursor:pointer}
+@media print{body{font-size:12pt;background:#fff;color:#000}main{max-width:none;padding:0}
+ .themebtn,#lb{display:none!important}h2{break-before:page}.cover+.tocbox{break-after:page}
+ figure,.feat,.box,tr{break-inside:avoid}a{color:#000;text-decoration:none}
+ .side{grid-template-columns:230px 1fr}.pair{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1fr 1fr 1fr}}
+</style>
+<style>.example{border:1px solid var(--line);border-left:4px solid #3b82c4;border-radius:8px;padding:10px 14px;margin:14px 0;background:var(--card)}.exhead{font-weight:700;margin:.2em 0 .5em}.extag{display:inline-block;background:#3b82c4;color:#fff;font-size:.8em;padding:.05em .6em;border-radius:3px;margin-right:.6em}.exscene{font-weight:400;font-size:.85em;opacity:.75;margin-left:.4em}.exintro{margin:.3em 0 .6em}.exrow{display:flex;align-items:center;gap:6px}.exrow figure.exshot{flex:1 1 0;min-width:0;margin:0;padding:4px}.exarrow{flex:0 0 auto;font-size:1.6em;font-weight:700;color:#3b82c4}.exshot figcaption{font-size:.85em;margin-top:4px}.exlab{display:inline-block;font-weight:700;background:var(--line);padding:0 .5em;border-radius:3px;margin-right:.4em}.exdo{margin:.6em 0 .2em}.exdo>b{font-size:.9em}.exdo ol{margin:.2em 0;padding-left:1.6em}.expoint{margin:.4em 0;background:var(--tip);padding:.4em .7em;border-radius:6px}.exgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.exgal figure{margin:0}.exgal figcaption{font-size:.85em}.exrow.n3,.exrow.n4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.exrow.n3 .exarrow,.exrow.n4 .exarrow{display:none}@media (max-width:700px){.exrow{flex-direction:column}.exarrow{transform:rotate(90deg)}.exrow figure.exshot{width:100%}}@media print{.exrow{flex-direction:row}.exrow.n3,.exrow.n4{display:grid}.example{break-inside:avoid}h2,h3,h4,.exlead{break-after:avoid}}</style>
+<style>html{scroll-padding-top:56px}.stnav{position:sticky;top:0;z-index:60;background:var(--card);border-bottom:1px solid var(--line)}.stnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;line-height:1.5}.stnav a{color:var(--accent);text-decoration:none;white-space:nowrap}.stnav a:hover{text-decoration:underline}.stnav a[aria-current="page"]{color:var(--fg);font-weight:700}.stnav-brand{font-weight:700}.stnav-sp{flex:1 1 auto}.stnav-off{color:var(--muted);white-space:nowrap}main{overflow-wrap:anywhere}@media (max-width:700px){.stnav{position:static}html{scroll-padding-top:0}main table{display:block;max-width:100%;overflow-x:auto}}@media print{.stnav{display:none}html{scroll-padding-top:0}}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:10px 0 22px}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}.card>a img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}.card .cb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}.card h4{margin:0;font-size:1.05em}.card h4 a{text-decoration:none}.card .cb>p{margin:0}.card .cb>p.yomi{color:var(--muted);font-size:.85em}.card .cb>p.acts{margin-top:auto;padding-top:6px}.acts{display:flex;flex-wrap:wrap;gap:8px}.btn{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:.92em;line-height:1.6;white-space:nowrap}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}.btn.off{color:var(--muted);border-style:dashed}.steps{list-style:none;padding:0;margin:10px 0 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;counter-reset:st}.steps>li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;counter-increment:st;margin:0}.steps>li::before{content:counter(st);display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:12px;background:var(--accent);color:var(--bg);font-weight:700;margin-right:8px}code.sha{word-break:break-all}.gintro{margin:-2px 0 10px}.cards.wide{grid-template-columns:minmax(0,1fr)}.card.wide{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:2px solid var(--accent)}.card.wide>a img{height:100%;border-bottom:0;border-right:1px solid var(--line)}.card.wide .cb{padding:16px 20px;gap:8px}.card.wide h4{font-size:1.25em}.cards.mini{grid-template-columns:minmax(0,520px)}.card.mini{display:grid;grid-template-columns:150px minmax(0,1fr);border-style:dashed}.card.mini>a img{height:100%;border-bottom:0;border-right:1px dashed var(--line)}.card.mini .cb{padding:8px 12px 10px;gap:4px;font-size:.92em}.card.mini h4{font-size:1em}@media (max-width:700px){.card.wide{grid-template-columns:minmax(0,1fr)}.card.wide>a img{height:auto;border-right:0;border-bottom:1px solid var(--line)}.cards.mini{grid-template-columns:minmax(0,1fr)}.card.mini{grid-template-columns:110px minmax(0,1fr)}}</style>
+<link rel="alternate" hreflang="ja" href="../terms.html">
+<link rel="alternate" hreflang="en" href="terms.html">
+<link rel="alternate" hreflang="x-default" href="terms.html">
+<style>.launchbar{background:var(--accent);color:var(--bg);text-align:center;padding:8px 16px;font-size:.95em;line-height:1.6}.launchbar p{margin:0}.launchbar a{color:var(--bg);font-weight:bold}.btn{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:.92em;line-height:1.6;white-space:nowrap}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}button.btn{font-family:inherit;background:var(--card);color:var(--fg);cursor:pointer}.btn.off,button.btn[disabled]{color:var(--muted);border-style:dashed;cursor:not-allowed}.foot p+p{margin-top:.4em}</style>
+</head>
+<body><nav class="stnav" aria-label="Site navigation"><div class="stnav-in"><a class="stnav-brand" href="index.html">SmartTools</a><a href="manuals/overview/index.html">Overall Specification</a><a href="guide.html#addons">Add-ons</a><a href="install.html">Installation</a><a href="guide.html#addons">Product guides</a><a href="faq.html">Help</a><span class="stnav-sp"></span><a href="faq.html">FAQ</a><a href="../terms.html" hreflang="ja" lang="ja">Japanese - 日本語</a></div></nav><main>
+<header class="cover"><p class="kicker">SmartTools</p><h1>SmartTools Terms of Service</h1></header>
+<nav class="tocbox"><h2>Contents</h2><ol class="toc"><li><a href="#s1">1. Purchase contract and roles</a></li><li><a href="#s2">2. Prices, taxes and payment</a></li><li><a href="#s3">3. Delivery</a></li><li><a href="#s4">4. What you get</a></li><li><a href="#s5">5. Free release until the end of 2026</a></li><li><a href="#s6">6. License of the code</a></li><li><a href="#s7">7. Images, manuals, name and logo</a></li><li><a href="#s8">8. System requirements and support</a></li><li><a href="#s9">9. Prohibited conduct</a></li><li><a href="#s10">10. Refunds</a></li><li><a href="#s11">11. Warranty and liability</a></li><li><a href="#s12">12. Changes to these terms</a></li><li><a href="#s13">13. Governing law and jurisdiction</a></li><li><a href="#s14">14. Contact</a></li></ol></nav>
+<p>Effective: 2027-01-01. Last updated: 2026-12-03.<br>Author (creator and provider): JELararagi ("the Author"). Contact: <a href="mailto:jelararagi@gmail.com">jelararagi@gmail.com</a><br>Sales and payment: The store where you buy is the seller (Merchant of Record). Polar Software, Inc. (United States; "Polar") Store:  / Superhive (operated by Autotroph, Inc., United States) <a href="https://superhivemarket.com/">https://superhivemarket.com/</a></p>
+<p>These terms set out the agreement between purchasers and the Author on the purchase and use of SmartTools (23 extensions for Blender; "the Products"). Please read them before you buy. By completing a purchase, you agree to these terms.</p>
+<h2 id="s1">1. Purchase contract and roles</h2>
+<ol><li>The Products are bought at either store (Polar or Superhive). The purchase contract is between you and the store where you buy. The Author is not the seller; each store, as the Merchant of Record selling the Author's products, handles payment, the collection and remittance of taxes, receipts, and refund processing.</li><li>The Author provides the license to use the Products, the files, updates, and support.</li><li>Payment, tax and receipt procedures, and matters between you and the store, follow the terms of the store where you bought. For Polar, that is Polar's Checkout Buyer Terms (<a href="https://polar.sh/legal/checkout-buyer-terms">https://polar.sh/legal/checkout-buyer-terms</a>). For Superhive, it is Superhive's Terms of Service (<a href="https://superhivemarket.com/policies/terms-of-service">https://superhivemarket.com/policies/terms-of-service</a>) and Privacy Policy (<a href="https://superhivemarket.com/policies/privacy-policy">https://superhivemarket.com/policies/privacy-policy</a>).</li></ol>
+<h2 id="s2">2. Prices, taxes and payment</h2>
+<ol><li>Prices are shown in US dollars and Japanese yen: $9 to $39 per extension (700 to 2,480 JPY; two are free), and $199 (12,800 JPY) for the Complete bundle (all 23 extensions). Pack prices are listed on the Pricing and purchase page.</li><li>At Polar, buyers in Japan see tax-inclusive prices. In some countries and regions, tax may be added at checkout. Taxes are collected and remitted by the store where you buy. Prices at Superhive are in US dollars.</li><li>You can pay with the methods the store where you buy supports: at Polar, the methods shown at checkout (such as cards); at Superhive, card or PayPal.</li><li>Prices may change. The price shown at checkout when you buy applies, and it does not change after your purchase.</li></ol>
+<h2 id="s3">3. Delivery</h2>
+<p>Once payment completes, you can download from the purchase confirmation page. Later downloads depend on the store. At Polar, you can download from the Polar customer portal (you sign in with the email address you used to buy). At Superhive, you can download from Orders in your Superhive account. Download links expire. If a link has expired, download again from the customer portal or Orders. If something goes wrong, contact <a href="mailto:jelararagi@gmail.com">jelararagi@gmail.com</a>.</p>
+<h2 id="s4">4. What you get</h2>
+<p>(1) The official files (ZIP) of the extensions you bought, (2) updates within the 1.x versions at no extra charge when they are released, and (3) support by email. The Complete bundle includes all 23 extensions. Updates and support under 1.x are on the same terms whichever store you buy from. How version 2.0 and later will be offered will be announced when they are released.</p>
+<h2 id="s5">5. Free release until the end of 2026</h2>
+<p>Until 2026-12-31, v1.0.0 is available free of charge on GitHub. From 2027-01-01, the Author's only official distribution is purchase through the stores (Polar and Superhive). Copies obtained before then may still be used under the license that came with them.</p>
+<h2 id="s6">6. License of the code</h2>
+<ol><li>The Products' code is provided under GPL-3.0-or-later (some third-party components keep their original licenses). Purchasers may freely use, modify and redistribute it under the GPL. No clause of these terms restricts the rights the GPL grants. If these terms conflict with the GPL as to the code, the GPL prevails.</li><li>See the License document and <code>LICENSE.md</code> for details.</li></ol>
+<h2 id="s7">7. Images, manuals, name and logo</h2>
+<ol><li>The images (icons and previews) and manuals the Author made for the Products are copyright the Author and are not licensed under the GPL. They may not be redistributed, alone or modified. When you redistribute the code (including modified versions), remove the Author's images or replace them with images of your own.</li><li>Seeing the icons while you use the Products in Blender, and using the Products to make personal or commercial work, is free.</li><li>Within the scope of section 7(e) of GPL version 3, the Author does not grant rights to the name "SmartTools" or its logo (no trademark is registered). Do not present a modified or redistributed copy as an official one from the Author. As section 5(a) of the GPL requires, a modified version must carry prominent notices stating that it was modified and giving a relevant date.</li></ol>
+<h2 id="s8">8. System requirements and support</h2>
+<ol><li>Blender 5.1.0 or later. Operation has been confirmed on Windows 11 with Blender 5.1.2. Other operating systems have not been checked. Exception: the Keymap Manager build is for Windows x64 only, and the Smart ID Suite build targets Windows x64 and Linux x64 (Linux x64 has not been tested). In the Workflow Pack and the Complete bundle, the same limits apply to those two extensions.</li><li>Support is provided by email for installing and using the Products. The Author tries to reply within a reasonable time but does not promise a time. General Blender tutoring and custom modification requests are out of scope.</li><li>Please include your Blender version, OS, the steps you took, and the error text.</li></ol>
+<h2 id="s9">9. Prohibited conduct</h2>
+<p>You must not: (1) gain unauthorized access or commit payment fraud; (2) harass the Author or other purchasers; (3) let others use your store account or customer portal sign-in; (4) redistribute the images or manuals contrary to section 7, or use the name or logo in a misleading way. Using, modifying and redistributing the code is free within the GPL's terms and is not restricted by this section.</p>
+<h2 id="s10">10. Refunds</h2>
+<p>The conditions for refunds and how to request one are set out in the Refund Policy. Refunds are made as follows, depending on the store. At Polar, the Author issues the refund from the Polar dashboard (Polar may also issue a refund under its own terms). At Superhive, Superhive issues the refund. If the store has its own refund conditions (such as Superhive's 30-day refund period), those conditions also apply.</p>
+<h2 id="s11">11. Warranty and liability</h2>
+<ol><li>The Author builds the Products with care but cannot promise error-free operation in every environment.</li><li>Except in cases of the Author's intent or gross negligence, the Author's liability for damages to a purchaser in connection with the purchase and use of the Products is limited to the amount the purchaser paid for that product.</li><li>The disclaimer of warranty and limitation of liability in sections 15 and 16 of the GPL are terms of the code license. Liability between purchasers and the Author is governed by this section.</li><li>These terms do not exclude or limit any liability that cannot be excluded or limited under the Consumer Contract Act of Japan or other laws.</li><li>We recommend backing up important data (.blend files, etc.) before using the Products.</li></ol>
+<h2 id="s12">12. Changes to these terms</h2>
+<p>Changes are posted on the site with an effective date. The changed terms apply to purchases made on or after that date. We will not make changes that disadvantage purchasers of items already bought (except changes needed to comply with the law).</p>
+<h2 id="s13">13. Governing law and jurisdiction</h2>
+<ol><li>These terms are governed by the laws of Japan. However, nothing in these terms takes away consumer rights under the laws of the country or region where you live that cannot be waived by agreement.</li><li>To the extent permitted by law, the district court with jurisdiction over the Author's place of residence has exclusive agreed jurisdiction as the court of first instance for disputes about these terms.</li><li>Matters concerning the purchase contract between you and the store follow the terms of the store where you bought.</li></ol>
+<h2 id="s14">14. Contact</h2>
+<p><a href="mailto:jelararagi@gmail.com">jelararagi@gmail.com</a> / Documentation and help: <a href="../index.html">https://jelararagi.github.io/SmartTools/</a></p>
+<footer class="foot"><p>© 2026 JELararagi ・ <a href="license.html">License</a> ・ </p><p><a href="license.html">License</a> ・ <a href="terms.html">Terms of Service</a> ・ <a href="refund.html">Refund Policy</a> ・ <a href="privacy.html">Privacy</a> ・ <a href="../tokushoho.html" hreflang="ja" lang="ja">Legal notice (Japan)</a> ・ <a href="faq.html">FAQ</a> ・ <a href="https://www.youtube.com/@JELararagi" rel="me">YouTube (author: JEL)</a> ・ <a href="https://x.com/JELararagi" rel="me">X</a></p></footer>
+</main>
+<button class="themebtn" type="button">Light / Dark</button>
+<script>(function(){var b=document.querySelector('.themebtn'),r=document.documentElement;try{var t=localStorage.getItem('theme');if(t)r.setAttribute('data-theme',t);}catch(e){}b.addEventListener('click',function(){var d=r.getAttribute('data-theme');var dark=d?d==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var n=dark?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartTools ライセンス（購入で得る物と GPL の関係） — SmartTools</title>
+<meta name="description" content="SmartTools ライセンス（購入で得る物と GPL の関係）">
+<style>
+:root{--bg:#f7f6f2;--fg:#23262b;--muted:#5b616b;--card:#ffffff;--line:#d9d6cf;--accent:#2d5d8a;--accent2:#e8eff6;--red:#c62828;--warn:#fbeaea;--note:#fff6e0;--tip:#e9f4ec;--code:#eceae4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1b1d21;--fg:#e6e6e3;--muted:#a5abb4;--card:#24272c;--line:#3a3e45;--accent:#8db8e0;--accent2:#22303d;--red:#ef7a7a;--warn:#3a2526;--note:#3a3222;--tip:#213328;--code:#2e3137}}
+:root[data-theme="dark"]{--bg:#1b1d21;--fg:#e6e6e3;--muted:#a5abb4;--card:#24272c;--line:#3a3e45;--accent:#8db8e0;--accent2:#22303d;--red:#ef7a7a;--warn:#3a2526;--note:#3a3222;--tip:#213328;--code:#2e3137}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"BIZ UDPGothic","Yu Gothic UI","Meiryo",sans-serif;font-size:17px;line-height:1.85}
+main{max-width:1080px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:2.1em;margin:.2em 0;line-height:1.3}
+h2{font-size:1.55em;margin:2.4em 0 .6em;padding:.35em .6em;border-left:8px solid var(--accent);background:var(--accent2);border-radius:4px}
+h3{font-size:1.25em;margin:1.8em 0 .5em;padding-bottom:.2em;border-bottom:2px solid var(--line)}
+h4{font-size:1.12em;margin:0 0 .3em;color:var(--accent)}
+a{color:var(--accent)}
+code{background:var(--code);padding:.05em .35em;border-radius:3px;font-size:.88em;word-break:break-all}
+kbd{border:1px solid var(--line);border-bottom-width:3px;border-radius:4px;padding:0 .4em;background:var(--card);font-size:.9em}
+.cover{padding:32px 24px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:bold;margin:0}.sub{color:var(--muted);margin:0}.lead{font-size:1.05em}
+.tocbox{margin-top:20px;padding:12px 24px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.tocbox h2{margin:.4em 0;background:none;border:none;padding:0}
+.toc{columns:2;column-gap:32px;padding-left:1.2em;margin:0;list-style:none}.toc li{break-inside:avoid}
+@media (max-width:700px){.toc{columns:1}}
+figure{margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+figure img{display:block;width:100%;height:auto;border-radius:4px;cursor:zoom-in}
+figure.narrow{max-width:300px}
+figcaption{font-size:.88em;color:var(--muted);margin-top:6px;line-height:1.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:start}
+@media (max-width:700px){.pair,.trio{grid-template-columns:1fr}}
+.side{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+.ba{margin:10px 0}
+.change{margin:4px 0 0;padding:.4em .8em;background:var(--accent2);border-radius:6px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.what{margin:.2em 0 .5em}
+.where{margin:.3em 0}.where span{display:inline-block;background:var(--accent);color:var(--bg);font-weight:bold;font-size:.82em;padding:0 .6em;border-radius:3px;margin-right:.6em}
+.steps{padding-left:1.6em}.steps li{margin:.25em 0}.steps.big li{margin:.6em 0}
+.box{display:flex;gap:12px;padding:10px 14px;border-radius:8px;margin:12px 0}
+.box>b{flex:0 0 auto;font-size:.85em;padding:.1em .6em;border-radius:3px;height:fit-content;color:#fff}
+.box.note{background:var(--note)}.box.note>b{background:#b7791f}
+.box.tip{background:var(--tip)}.box.tip>b{background:#2f7d4a}
+.box.warn{background:var(--warn)}.box.warn>b{background:#c62828}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92em}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+th{background:var(--accent2)}
+td.num{white-space:nowrap}
+.sha{font-size:.78em}
+table.mini{margin:8px 0}
+.tag{font-size:.8em;font-weight:bold;padding:.05em .5em;border-radius:3px;color:#fff;white-space:nowrap}
+.t必須{background:#c62828}.t推奨{background:#2d5d8a}.t任意{background:#6b7280}
+.c-r{color:#5d6fe0;font-weight:bold}.c-l{color:#e07a1f;font-weight:bold}.c-x{color:#1aa5a5;font-weight:bold}
+.chapterlead{font-size:1.05em;padding:.6em 1em;border-left:4px solid var(--line)}
+dl.faq dt,dl.gloss dt{font-weight:bold;margin-top:1em;color:var(--accent)}
+dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
+.can li{margin:.3em 0}
+.foot{color:var(--muted);text-align:center;margin-top:3em}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:16px}
+#lb img{max-width:100%;max-height:100%;border-radius:4px}
+#lb.on{display:flex}
+.themebtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:20px;padding:6px 12px;font-size:.85em;cursor:pointer}
+@media print{body{font-size:12pt;background:#fff;color:#000}main{max-width:none;padding:0}
+ .themebtn,#lb{display:none!important}h2{break-before:page}.cover+.tocbox{break-after:page}
+ figure,.feat,.box,tr{break-inside:avoid}a{color:#000;text-decoration:none}
+ .side{grid-template-columns:230px 1fr}.pair{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1fr 1fr 1fr}}
+</style>
+<style>.example{border:1px solid var(--line);border-left:4px solid #3b82c4;border-radius:8px;padding:10px 14px;margin:14px 0;background:var(--card)}.exhead{font-weight:700;margin:.2em 0 .5em}.extag{display:inline-block;background:#3b82c4;color:#fff;font-size:.8em;padding:.05em .6em;border-radius:3px;margin-right:.6em}.exscene{font-weight:400;font-size:.85em;opacity:.75;margin-left:.4em}.exintro{margin:.3em 0 .6em}.exrow{display:flex;align-items:center;gap:6px}.exrow figure.exshot{flex:1 1 0;min-width:0;margin:0;padding:4px}.exarrow{flex:0 0 auto;font-size:1.6em;font-weight:700;color:#3b82c4}.exshot figcaption{font-size:.85em;margin-top:4px}.exlab{display:inline-block;font-weight:700;background:var(--line);padding:0 .5em;border-radius:3px;margin-right:.4em}.exdo{margin:.6em 0 .2em}.exdo>b{font-size:.9em}.exdo ol{margin:.2em 0;padding-left:1.6em}.expoint{margin:.4em 0;background:var(--tip);padding:.4em .7em;border-radius:6px}.exgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.exgal figure{margin:0}.exgal figcaption{font-size:.85em}.exrow.n3,.exrow.n4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.exrow.n3 .exarrow,.exrow.n4 .exarrow{display:none}@media (max-width:700px){.exrow{flex-direction:column}.exarrow{transform:rotate(90deg)}.exrow figure.exshot{width:100%}}@media print{.exrow{flex-direction:row}.exrow.n3,.exrow.n4{display:grid}.example{break-inside:avoid}h2,h3,h4,.exlead{break-after:avoid}}</style>
+<style>html{scroll-padding-top:56px}.stnav{position:sticky;top:0;z-index:60;background:var(--card);border-bottom:1px solid var(--line)}.stnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;line-height:1.5}.stnav a{color:var(--accent);text-decoration:none;white-space:nowrap}.stnav a:hover{text-decoration:underline}.stnav a[aria-current="page"]{color:var(--fg);font-weight:700}.stnav-brand{font-weight:700}.stnav-sp{flex:1 1 auto}.stnav-off{color:var(--muted);white-space:nowrap}main{overflow-wrap:anywhere}@media (max-width:700px){.stnav{position:static}html{scroll-padding-top:0}main table{display:block;max-width:100%;overflow-x:auto}}@media print{.stnav{display:none}html{scroll-padding-top:0}}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:10px 0 22px}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}.card>a img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}.card .cb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}.card h4{margin:0;font-size:1.05em}.card h4 a{text-decoration:none}.card .cb>p{margin:0}.card .cb>p.yomi{color:var(--muted);font-size:.85em}.card .cb>p.acts{margin-top:auto;padding-top:6px}.acts{display:flex;flex-wrap:wrap;gap:8px}.btn{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:.92em;line-height:1.6;white-space:nowrap}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}.btn.off{color:var(--muted);border-style:dashed}.steps{list-style:none;padding:0;margin:10px 0 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;counter-reset:st}.steps>li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;counter-increment:st;margin:0}.steps>li::before{content:counter(st);display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:12px;background:var(--accent);color:var(--bg);font-weight:700;margin-right:8px}code.sha{word-break:break-all}.gintro{margin:-2px 0 10px}.cards.wide{grid-template-columns:minmax(0,1fr)}.card.wide{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:2px solid var(--accent)}.card.wide>a img{height:100%;border-bottom:0;border-right:1px solid var(--line)}.card.wide .cb{padding:16px 20px;gap:8px}.card.wide h4{font-size:1.25em}.cards.mini{grid-template-columns:minmax(0,520px)}.card.mini{display:grid;grid-template-columns:150px minmax(0,1fr);border-style:dashed}.card.mini>a img{height:100%;border-bottom:0;border-right:1px dashed var(--line)}.card.mini .cb{padding:8px 12px 10px;gap:4px;font-size:.92em}.card.mini h4{font-size:1em}@media (max-width:700px){.card.wide{grid-template-columns:minmax(0,1fr)}.card.wide>a img{height:auto;border-right:0;border-bottom:1px solid var(--line)}.cards.mini{grid-template-columns:minmax(0,1fr)}.card.mini{grid-template-columns:110px minmax(0,1fr)}}</style>
+<link rel="alternate" hreflang="ja" href="license.html">
+<link rel="alternate" hreflang="en" href="en/license.html">
+<link rel="alternate" hreflang="x-default" href="en/license.html">
+<style>.launchbar{background:var(--accent);color:var(--bg);text-align:center;padding:8px 16px;font-size:.95em;line-height:1.6}.launchbar p{margin:0}.launchbar a{color:var(--bg);font-weight:bold}.btn{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:.92em;line-height:1.6;white-space:nowrap}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}button.btn{font-family:inherit;background:var(--card);color:var(--fg);cursor:pointer}.btn.off,button.btn[disabled]{color:var(--muted);border-style:dashed;cursor:not-allowed}.foot p+p{margin-top:.4em}</style>
+</head>
+<body><nav class="stnav" aria-label="サイト内の移動"><div class="stnav-in"><a class="stnav-brand" href="index.html">SmartTools</a><a href="manuals/overview/index.html">全体仕様書</a><a href="guide.html#addons">アドオン一覧</a><a href="install.html">入れ方</a><a href="guide.html#addons">製品ガイド</a><a href="faq.html">ヘルプ</a><span class="stnav-sp"></span><a href="faq.html">よくある質問</a><a href="en/license.html" hreflang="en" lang="en">English</a></div></nav><main>
+<header class="cover"><p class="kicker">SmartTools</p><h1>SmartTools ライセンス（購入で得る物と GPL の関係）</h1></header>
+<nav class="tocbox"><h2>目次</h2><ol class="toc"><li><a href="#s1">1. 要点</a></li><li><a href="#s2">2. 購入で得る物</a></li><li><a href="#s3">3. コードのライセンス（GPL）</a></li><li><a href="#s4">4. 第三者の部品</a></li><li><a href="#s5">5. 画像・解説書・名前とロゴ</a></li><li><a href="#s6">6. 動作環境</a></li><li><a href="#s7">7. 配布の経緯</a></li><li><a href="#s8">8. 関連する文書</a></li></ol></nav>
+<p>施行日：2027-01-01　最終更新：2026-12-03<br>作者（制作者・提供者）：JELararagi　連絡先：<a href="mailto:jelararagi@gmail.com">jelararagi@gmail.com</a><br>販売・決済：購入した売り場が販売者（Merchant of Record）です。Polar Software, Inc.（米国）ストア：／Superhive（運営：Autotroph, Inc.。米国）<a href="https://superhivemarket.com/">https://superhivemarket.com/</a></p>
+<p>SmartTools は、Blender 5.1.0 以降で動く拡張機能 23 本です。この文書は、お金を払って得る物と、コードのライセンス（GPL）がどう関係するかを、平易に書いたものです。拡張機能ごとのライセンスの一覧は <code>LICENSE.md</code> にあります（正本は各 ZIP の中の <code>blender_manifest.toml</code>・<code>license.txt</code>・<code>THIRD_PARTY_NOTICES.md</code>）。</p>
+<h2 id="s1">1. 要点</h2>
+<ul><li>コードは <strong>GPL-3.0-or-later</strong> です（23 本すべて）。購入した方は、GPL の条件で、<strong>自由に使い、調べ、変え、再配布できます</strong>。作者は、この自由を狭める条件を付けません。</li><li>代金は、<strong>公式の配布物（ZIP）の提供・1.x の更新の提供・メールでのサポート</strong>への対価です。コードを使う権利は、代金ではなく GPL から生じます。</li><li>一部の拡張機能には、GPL-2.0-or-later や MIT などの第三者の部品が入っています。それらは元のライセンスのままです。</li><li>作者が作った画像（アイコン・プレビュー）と解説書は GPL の対象ではなく、再配布できません。「SmartTools」の名前とロゴを使う権利も、GPL では許諾しません（5）。</li></ul>
+<h2 id="s2">2. 購入で得る物</h2>
+<div class="tablewrap"><table><thead><tr><th>得る物</th><th>内容</th></tr></thead><tbody><tr><td>公式の配布物</td><td>購入した拡張機能の ZIP（単品は 700 円から。全部入り 12,800 円は 23 本すべて）。決済の完了後、購入完了の画面からダウンロードできます。後からは、Polar では顧客ポータル（購入に使ったメールアドレスでサインインします）、Superhive ではアカウントの Orders からダウンロードできます。ダウンロードのリンクには有効期限があります。</td></tr><tr><td>更新</td><td>1.x の版の更新を出したときは、追加の料金なしで受け取れます。どの売り場で買っても同じ条件です。</td></tr><tr><td>サポート</td><td>メール（<a href="mailto:jelararagi@gmail.com">jelararagi@gmail.com</a>）での、導入と動作についてのサポート。</td></tr></tbody></table></div>
+<h2 id="s3">3. コードのライセンス（GPL）</h2>
+<ul><li>各 ZIP のコードは、GNU 一般公衆利用許諾書（GPL）第 3 版またはそれ以降の版の条件で提供します。全文は各 ZIP の <code>licenses/COPYING-GPL-3.0.txt</code> にあります。</li><li>購入した方は、GPL の条件の範囲で、使う・変える・複製する・他の人へ渡す（有料・無料を問わない）ことができます。再配布するときは、GPL の条件（ライセンス文と著作権表示を付ける、受け取る人にも同じ自由を与える、ソースコードを提供する など）を守ってください。</li><li>公式の配布物を購入していない人が、GPL の条件で再配布された物を受け取ることも妨げません。作者の更新の提供とサポートは、購入した方に対するものです。</li><li>保証：GPL 第 15・16 条は、法令が許す範囲でコードを無保証とし、責任を制限しています。これはコードのライセンスとしての定めです。購入した方に対する作者の責任は、利用規約（第 11 条）に定めています。</li></ul>
+<h2 id="s4">4. 第三者の部品</h2>
+<ul><li>一部の拡張機能は、Blender 付属のアドオンなど、第三者が作った部品を含みます（例：GPL-2.0-or-later、GPL-3.0-or-later、MIT）。</li><li>それらの著作権表示とライセンス文は ZIP の中（<code>THIRD_PARTY_NOTICES.md</code>・各部品のフォルダー・<code>licenses/</code>）にあり、元のライセンスの条件が適用されます。部品に含まれる画像も同じです。作者はそれらの権利者ではありません。</li><li>一覧は <code>LICENSE.md</code> を見てください。</li></ul>
+<h2 id="s5">5. 画像・解説書・名前とロゴ</h2>
+<ul><li><strong>画像と解説書</strong>：作者が各拡張機能のために作ったアイコン・プレビューの画像と、解説書（ウェブで公開している物を含みます）の著作権は JELararagi にあり、GPL の対象ではありません。単体でも、改変しても、再配布はできません（各 ZIP の <code>license.txt</code> のとおり）。解説書は、ご自身の学習と仕事のために読み、使うことができます。</li><li><strong>コードを再配布するとき</strong>：改変した版を含め、作者の画像を取り除くか、ご自身で用意した画像に差し替えてください。第三者の部品に含まれる画像は、その部品の元のライセンスに従います。</li><li><strong>自由にできること</strong>：拡張機能を Blender で使う中でアイコンが表示されることや、拡張機能を使って個人・商用の作品を作ることは自由です。作った作品は作った方の物です。</li><li><strong>名前とロゴ</strong>：GPL はコードの著作権についての許諾で、名前とロゴを使う権利は含みません。作者は、GPL 第 3 版の第 7 条 (e) の範囲で、「SmartTools」の名前とロゴについての権利を許諾しません。商標の登録はしていません。改変した物や再配布した物を、作者の公式の物と誤認させる使い方はしないでください。改変した版には、GPL 第 5 条 (a) のとおり、改変したことと日付を目立つように書いてください。あわせて、公式の物と紛らわしくない名前を付けていただくようお願いします。「SmartTools の拡張機能を元にした」などの事実を述べることは自由です。</li></ul>
+<h2 id="s6">6. 動作環境</h2>
+<p>Blender 5.1.0 以降。動作確認は Windows 11・Blender 5.1.2 で行っています。ほかの OS は確認していません。 ただし、Keymap Manager の配布版は Windows x64 専用、Smart ID Suite の配布版は Windows x64 と Linux x64 が対象です（Linux x64 での動作は未検証）。この 2 本を収録する作業環境 パックと全部入りでも、その 2 本には同じ制限があります。</p>
+<h2 id="s7">7. 配布の経緯</h2>
+<p>2026-12-31 までは、GitHub で v1.0.0 を無料で公開しています。2027-01-01 からの作者の公式の配布は、各売り場（Polar・Superhive）での購入だけです。それより前に入手した物は、入手した時のライセンスのまま使えます。</p>
+<h2 id="s8">8. 関連する文書</h2>
+<p>利用規約・返金ポリシー・プライバシー・特定商取引法に基づく表記。解説・ヘルプ：<a href="index.html">https://jelararagi.github.io/SmartTools/</a></p>
+<footer class="foot"><p>© 2026 JELararagi ・ <a href="license.html">ライセンス</a> ・ </p><p><a href="license.html">ライセンス</a> ・ <a href="terms.html">利用規約</a> ・ <a href="refund.html">返金ポリシー</a> ・ <a href="privacy.html">プライバシー</a> ・ <a href="tokushoho.html">特定商取引法に基づく表記</a> ・ <a href="faq.html">よくある質問</a> ・ <a href="https://www.youtube.com/@JELararagi" rel="me">YouTube（作者・蘭ジェル）</a> ・ <a href="https://x.com/JELararagi" rel="me">X</a></p></footer>
+</main>
+<button class="themebtn" type="button">明るさの切替</button>
+<script>(function(){var b=document.querySelector('.themebtn'),r=document.documentElement;try{var t=localStorage.getItem('theme');if(t)r.setAttribute('data-theme',t);}catch(e){}b.addEventListener('click',function(){var d=r.getAttribute('data-theme');var dark=d?d==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var n=dark?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+</body>
+</html>
