@@ -52,3 +52,21 @@ document.addEventListener('input', (event) => {
   const slider = event.target.closest('.ev-loupe input[type="range"]');
   if (slider) slider.closest('.ev-loupe').querySelector('.ev-compare').style.setProperty('--edge', slider.value + '%');
 });
+
+document.addEventListener('click', async event => {
+  const button = event.target.closest('[data-course-copy]');
+  if (!button) return;
+  const code = button.parentElement.querySelector('pre code');
+  const english = document.documentElement.lang.startsWith('en');
+  try {
+    await navigator.clipboard.writeText(code.textContent);
+    button.textContent = english ? 'Copied' : 'コピーしました';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(code);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    button.textContent = english ? 'Selection ready · Ctrl+C / ⌘C' : '全文を選択しました · Ctrl+C / ⌘C';
+  }
+});
