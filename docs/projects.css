@@ -1,0 +1,35 @@
+/* The portfolio groups results by what buyers make. Product navigation uses the existing six-stage directory. */
+.project-library{position:relative;background:#eef1eb;color:#182925;padding:clamp(42px,6vw,96px) 0}
+.project-legacy-anchor{position:absolute;top:0;scroll-margin-top:78px}
+#projects,.project-card{scroll-margin-top:88px}
+.projects-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 0 clamp(22px,3vw,40px)}
+.projects-head h2{margin:0;color:#172b27;font-size:clamp(27px,3.25vw,54px);line-height:1.3;letter-spacing:-.047em}
+.projects-head h2>span{display:inline-block}
+.projects-head>p{max-width:33em;margin:0;color:#43564c;font-size:.94rem;line-height:1.8}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,50px) clamp(16px,2vw,34px)}
+.project-card{min-width:0;display:flex;flex-direction:column;border-top:1px solid #b5c2ba;padding-top:12px}
+.project-cover{display:block;color:inherit;text-decoration:none}
+.project-art{display:flex;overflow:hidden;width:100%;aspect-ratio:2.08;gap:2px;border-radius:3px;background:#b9c6bb}
+.project-frame{position:relative;display:block;min-width:0;min-height:0;flex:1 1 0%;height:100%}
+.project-art img{width:100%;height:100%;display:block;object-fit:cover}
+.project-frame .frame-caption{position:absolute;left:7px;bottom:7px;background:rgba(17,29,27,.85);padding:2px 6px;border-radius:2px;font-size:clamp(10px,.75vw,12px);line-height:1.5;color:#fff;letter-spacing:.01em}
+.projects-head h2,.project-card h3{text-wrap:balance}
+.project-art-character img{object-position:50% 47%}
+.project-art-product{background:#e4cfbb}
+.project-art-product .project-frame:first-child{flex-grow:1.68}
+.project-art-product .project-frame:last-child{flex-grow:.75;object-position:50% 50%}
+.project-art-architecture img{object-position:50% 52%}
+.project-art-motion{background:#10171a}
+.project-art-motion img{object-fit:cover;object-position:50% 55%}
+.project-art-compositing img{object-position:51% 50%}
+.project-art-handoff img{object-position:49% 46%}
+.project-field{color:#426053;font-size:.81rem;line-height:1.5;font-weight:600;letter-spacing:.025em;margin:13px 0 6px}
+.project-card h3{font-size:clamp(19px,1.55vw,26px);line-height:1.45;letter-spacing:-.035em;color:#142922;margin:0}
+.project-copy{margin:9px 0 15px;color:#3d4b44;line-height:1.8;font-size:clamp(.84rem,.98vw,.97rem)}
+.project-tools{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 15px;margin-top:auto}
+.project-tools a{color:#214e41;font-size:.81rem;font-weight:600;text-underline-offset:4px;text-decoration-thickness:1px;line-height:1.8}
+.project-cover:hover h3,.project-cover:focus-visible h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.project-cover:focus-visible,.project-tools a:focus-visible{outline:2px solid #26775f;outline-offset:4px}
+@media(max-width:1050px){.projects-head{display:block}.projects-head>p{margin-top:10px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.project-grid{grid-template-columns:minmax(0,1fr);gap:28px}.project-card{padding-top:9px}.project-art{aspect-ratio:2.22}.project-tools a{font-size:.82rem}.projects-head>p{font-size:.88rem}.project-copy{margin-bottom:8px}}
+@media(max-width:420px){.suite-actions:has(.project-entry){column-gap:13px;row-gap:8px}.suite-actions .project-entry{font-size:.77rem}}
