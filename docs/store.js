@@ -35,3 +35,14 @@
 
 // 使用例の分野の絞り込み
 (()=>{const bar=document.querySelector('[data-use-filter]');if(!bar)return;const cards=[...document.querySelectorAll('#projects [data-fields]')];const groups=[...document.querySelectorAll('#projects .use-group')];function pick(k){for(const c of cards)c.hidden=k!=='all'&&!c.dataset.fields.split(' ').includes(k);for(const g of groups)g.hidden=![...g.querySelectorAll('[data-fields]')].some(c=>!c.hidden);for(const b of bar.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.pick===k))}bar.hidden=false;bar.addEventListener('click',e=>{const b=e.target.closest('button[data-pick]');if(b)pick(b.dataset.pick)});function reveal(){const id=location.hash.slice(1);const el=id&&document.getElementById(id);if(el&&el.closest('#projects')&&(el.hidden||el.closest('[hidden]'))){pick('all');el.scrollIntoView()}}window.addEventListener('hashchange',reveal);reveal()})();
+
+// A bookmark can point straight to an individual workflow on the overview.
+(() => {
+  const reveal = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    const stage = target && target.closest('details.retail-stage');
+    if (stage) stage.open = true;
+  };
+  window.addEventListener('hashchange', reveal);
+  reveal();
+})();
