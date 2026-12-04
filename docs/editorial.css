@@ -75,3 +75,25 @@ main .ed-cover .ed-example{grid-column:2;grid-row:1 / span 6;align-self:center;m
 .ed-example figcaption{font-weight:600;font-size:.82rem;line-height:1.6;color:var(--ed-link);padding:8px 12px}.ed-example figcaption a{text-decoration:none}.ed-example figcaption a:hover{text-decoration:underline}
 .ed-guide .route-menu{background:transparent;padding:0;border:0;border-radius:0}.ed-guide .route-menu ol{background:transparent;border:0;margin:0;padding:0;gap:6px 10px}.ed-guide .route-menu li{margin:0;padding:0;background:none}.ed-guide .route-menu a{background:#fff;color:#205a61;border:1px solid #bdcdcb;border-radius:3px;display:block;padding:7px 13px}.ed-guide .route-menu a:hover{border-color:#205a61}
 @media(max-width:700px){main .ed-cover:has(.ed-example){display:block}main .ed-cover .ed-example{display:grid;grid-template-columns:96px 1fr;max-width:100%;align-items:center;margin-top:12px}.ed-example img{height:62px}.ed-example figcaption{font-size:.8rem;padding:6px 10px}}
+
+/* Let wide reference tables scroll inside their existing wrappers. */
+.ed-doc main div > table {
+  display:table;
+  table-layout:auto;
+  width:100%;
+  max-width:none;
+  overflow:visible;
+}
+.ed-doc main table th,
+.ed-doc main table td {
+  min-width:8em;
+  word-break:normal;
+  overflow-wrap:anywhere;
+  line-break:strict;
+}
+.ed-doc main tr > :first-child:nth-last-child(2) {min-width:8.5em;}
+.ed-doc main td.num {min-width:4em;}
+
+.ed-doc .bhr-example .bhr-steps {grid-template-columns:minmax(0, 1fr);}
+.ed-doc .bhr-example .bhr-step,
+.ed-doc .bhr-example .bhr-step > * {min-width:0;}

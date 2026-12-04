@@ -1,7 +1,7 @@
 /* Work gallery and finished-project stories */
 .work-library,.work-story{--work-ink:#182923;--work-secondary:#43534b;--work-link:#175240;--work-rule:#b8c6bc;color:var(--work-ink)}
 .work-library{background:#edf1ea;padding:clamp(42px,5vw,78px) 0;position:relative}
-.work-alias{position:absolute;top:0}.work-library,.work-alias,.work-tile,.work-needs,.work-story section,.work-section li{scroll-margin-top:86px}
+.work-alias{position:absolute;top:0}.work-library,.work-alias,.work-tile,.work-needs,.work-story section,#breakdown.work-section > ol > li{scroll-margin-top:86px}
 .work-library-head,.work-intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}
 .work-library-head h2,.work-intro h1,.work-section h2,.work-purchase h2{color:var(--work-ink);margin:0;letter-spacing:-.045em;line-height:1.28;font-size:clamp(28px,3.1vw,53px)}
 .work-library-head h2 span{display:inline-block}
@@ -39,9 +39,9 @@
 .work-problem>span,.work-index{color:#486758;font-weight:600}
 .work-problem p,.work-section p,.work-purchase p{margin:7px 0;color:var(--work-secondary)}
 .work-section h2,.work-purchase h2{font-size:clamp(25px,2.5vw,39px)}
-.work-section ol,.work-buy-grid ul{list-style:none;padding:0}
-.work-section ol{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin:12px 0 0}
-.work-section li{display:grid;grid-template-columns:30px 1fr;gap:12px;border-top:1px solid var(--work-rule);padding:18px 0;margin:0}
+#breakdown.work-section > ol,.work-buy-grid ul{list-style:none;padding:0}
+#breakdown.work-section > ol{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin:12px 0 0}
+#breakdown.work-section > ol > li{display:grid;grid-template-columns:30px minmax(0, 1fr);gap:12px;border-top:1px solid var(--work-rule);padding:18px 0;margin:0}
 .work-section h3,.work-purchase h3{margin:0;font-size:1.13rem;line-height:1.55}.work-section p,.work-purchase p{font-size:.92rem}
 .work-purchase{padding:26px clamp(16px,3vw,45px);background:#e1eae1;border-radius:5px;margin:26px 0}
 .work-buy-grid{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:24px;margin:20px 0}
@@ -51,7 +51,7 @@
 .work-buy-grid a strong{white-space:nowrap}.work-buy-primary{margin:9px 0;font-weight:600}
 .work-library a:focus-visible,.work-story a:focus-visible,.work-story input:focus-visible{outline:2px solid #237657;outline-offset:3px}
 @media(max-width:1000px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work-intro{align-items:start;flex-direction:column}.work-intro .work-links{flex-direction:row;gap:12px 20px}.work-library-head{align-items:start;flex-direction:column;gap:12px}}
-@media(max-width:640px){.work-grid,.work-buy-grid,.work-section ol,.work-needs ul,.work-problem{grid-template-columns:1fr}.work-grid{gap:26px}.work-story-inner{width:calc(100% - 32px)}.work-intro{margin-top:15px;gap:8px}.work-problem{gap:5px}.work-marks a{width:32px;height:32px}.work-purchase{margin-inline:-4px}.work-story section,.work-section li{scroll-margin-top:96px}}
+@media(max-width:640px){.work-grid,.work-buy-grid,#breakdown.work-section > ol,.work-needs ul,.work-problem{grid-template-columns:1fr}.work-grid{gap:26px}.work-story-inner{width:calc(100% - 32px)}.work-intro{margin-top:15px;gap:8px}.work-problem{gap:5px}.work-marks a{width:32px;height:32px}.work-purchase{margin-inline:-4px}.work-story section,#breakdown.work-section > ol > li{scroll-margin-top:96px}}
 @media(max-width:420px){.suite-actions:has(.project-entry){column-gap:13px;row-gap:8px}.suite-actions .project-entry{font-size:.77rem}}
 
 .work-use-index{border:1px solid #a9bbac;border-radius:5px;padding:16px 20px;margin:18px 0 0;font-size:.92rem;line-height:1.8}.work-use-index a,.use-foot a{color:#1a4e38;font-weight:600;text-underline-offset:3px}
@@ -68,7 +68,19 @@
 .lesson-source summary {cursor:pointer;font-weight:650;}
 .lesson-source button {margin:.85rem 0;padding:.55rem .95rem;background:#14363a;color:#fff;border:0;border-radius:.35rem;cursor:pointer;}
 .lesson-source pre {max-height:22rem;max-width:100%;overflow:auto;font-size:.85rem;white-space:pre;background:#132025;color:#edf2f1;padding:1rem;border-radius:.3rem;}
-.lesson-steps li {padding:.2rem 0;}
+.artwork-lesson .lesson-steps {
+  display:block;
+  margin:1rem 0;
+  padding-inline-start:1.8em;
+  list-style:decimal outside;
+}
+.lesson-steps > li {
+  display:list-item;
+  margin:.4em 0;
+  padding-inline-start:.25em;
+  word-break:normal;
+  line-break:strict;
+}
 .external-purchase-note {font-size:.88rem;line-height:1.6;}
 
 .artwork-lesson .lesson-checkpoint {width:min(100%,40rem);margin:1.15rem 0 1.65rem;}
