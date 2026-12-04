@@ -80,7 +80,7 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <header class="cover"><p class="kicker">SmartTools</p><h1>Installing SmartTools</h1>
 <p class="sub">Blender 5.1.0 or later / Installing an individual add-on</p>
 <p class="lead">Check the filename first. Install an individual add-on ZIP directly. Extract a download bundle once to get the add-on and its help files. Installation works offline.</p></header>
-<nav class="tocbox"><h2>Contents</h2><ol class="toc"><li><a href="#req">Requirements</a></li><li><a href="#download">Download the ZIP</a></li><li><a href="#install">Install in Blender</a></li><li><a href="#check">Verify the Files (Optional)</a></li><li><a href="#after">After Installing</a></li><li><a href="#trouble">Troubleshooting</a></li></ol></nav>
+<nav class="tocbox"><h2>Contents</h2><ol class="toc"><li><a href="#req">Requirements</a></li><li><a href="#download">Download the ZIP</a></li><li><a href="#install">Install in Blender</a></li><li><a href="#check">Check that the extension is enabled</a></li><li><a href="#after">After Installing</a></li><li><a href="#trouble">Troubleshooting</a></li></ol></nav>
 <h2 id="req">Requirements</h2>
 <ul><li>Blender 5.1.0 or later (tested with Blender 5.1.2).</li><li>The ZIP of the add-on you want to install.</li></ul>
 <h2 id="download">Download the ZIP</h2>
@@ -105,10 +105,9 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <li>In the file browser, select one downloaded ZIP and click <b>Install from Disk</b>.</li>
 <li>Open <b>Add-ons</b> in the list on the left and make sure the add-on you installed is checked (enabled).</li></ol>
 <p>If another version of the same add-on is already installed, remove it before installing (<a href="manuals/overview/index.html#s8">Overall Specification, Chapter 8</a>). If an old and a new version are installed at the same time, panels may appear twice or registration may fail.</p>
-<h2 id="check">Verify the Files (Optional)</h2>
-<p>You can check that a downloaded ZIP is not corrupted with its SHA-256 value. If the value you get matches the one in <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>, the file is fine (upper and lower case do not matter).</p>
-<ul><li>Windows (PowerShell): <code>Get-FileHash .\Smart_UV_Suite_1.0.0.zip -Algorithm SHA256</code></li>
-<li>macOS / Linux: <code>shasum -a 256 Smart_UV_Suite_1.0.0.zip</code></li></ul>
+<h2 id="check">Check that the extension is enabled</h2>
+<p>Open Edit → Preferences → Add-ons and search for the product name. Its checkbox should be enabled.</p>
+
 <h2 id="after">After Installing</h2>
 <ul><li>Interface Language: <a href="manuals/overview/index.html#s4">Overall Specification, Chapter 4</a></li>
 <li>Using the N Panel and the “?” Help: <a href="manuals/overview/index.html#s5">Overall Specification, Chapter 5</a></li>

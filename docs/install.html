@@ -80,7 +80,7 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <header class="cover"><p class="kicker">SmartTools</p><h1>SmartTools の入れ方</h1>
 <p class="sub">Blender 5.1.0 以上 ／ 個別アドオンの導入</p>
 <p class="lead">ファイル名で手順が決まります。製品の ZIP はそのまま入れ、解説付きのダウンロード一式は一度展開します。導入時のインターネット接続は不要です。</p></header>
-<nav class="tocbox"><h2>目次</h2><ol class="toc"><li><a href="#req">必要なもの</a></li><li><a href="#download">ZIP をダウンロードする</a></li><li><a href="#install">Blender に入れる</a></li><li><a href="#check">ファイルを確かめる（任意）</a></li><li><a href="#after">入れた後に</a></li><li><a href="#trouble">困った時</a></li></ol></nav>
+<nav class="tocbox"><h2>目次</h2><ol class="toc"><li><a href="#req">必要なもの</a></li><li><a href="#download">ZIP をダウンロードする</a></li><li><a href="#install">Blender に入れる</a></li><li><a href="#check">インストールできたか確認する</a></li><li><a href="#after">入れた後に</a></li><li><a href="#trouble">困った時</a></li></ol></nav>
 <h2 id="req">必要なもの</h2>
 <ul><li>Blender 5.1.0 以上（Blender 5.1.2 で動作を確かめています）。</li><li>入れたいアドオンの ZIP。</li></ul>
 <h2 id="download">ZIP をダウンロードする</h2>
@@ -105,10 +105,9 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <li>ファイルを選ぶ画面で、ダウンロードした ZIP を 1 つ選び、<b>「ディスクからインストール」</b>を押します。</li>
 <li>左の一覧の <b>「アドオン」</b> を開き、入れたアドオンにチェックが入っている（有効になっている）ことを確かめます。</li></ol>
 <p>同じアドオンの別の版がすでに入っている時は、先にそれを削除してから入れてください（<a href="manuals/overview/index.html#s8">全体仕様書 8 章</a>）。古い版と新しい版が同時に入っていると、パネルが二重に出たり、登録に失敗したりします。</p>
-<h2 id="check">ファイルを確かめる（任意）</h2>
-<p>ダウンロードした ZIP が壊れていないかは、SHA-256 の値で確かめられます。出た値が <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> の値と同じなら問題ありません（大文字・小文字の違いは気にしなくてかまいません）。</p>
-<ul><li>Windows（PowerShell）：<code>Get-FileHash .\Smart_UV_Suite_1.0.0.zip -Algorithm SHA256</code></li>
-<li>macOS・Linux：<code>shasum -a 256 Smart_UV_Suite_1.0.0.zip</code></li></ul>
+<h2 id="check">インストールできたか確認する</h2>
+<p>「編集」→「プリファレンス」→「アドオン」で製品名を検索し、チェックが入っていることを確認します。</p>
+
 <h2 id="after">入れた後に</h2>
 <ul><li>画面を日本語にする：<a href="manuals/overview/index.html#s4">全体仕様書 4 章</a></li>
 <li>N パネルと「？」ヘルプの使い方：<a href="manuals/overview/index.html#s5">全体仕様書 5 章</a></li>

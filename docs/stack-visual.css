@@ -8,3 +8,18 @@
 .vc-impeller:has(input:focus-visible) .vc-levels{outline:3px solid #b77642;outline-offset:2px}.vc-change>summary{cursor:pointer;font-weight:600}.vc-change .vc-grid{margin:12px 0}.vc-mod-links{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:12px;font-size:.9rem}.vc-mod-links a{color:#215445}
 .vc-work-list summary{display:flex;align-items:center;gap:10px}.vc-work-list summary::before{content:'▸';font-size:13px}.vc-work-list details[open]>summary::before{content:'▾'}.vc-work-list summary>img{width:clamp(80px,14vw,135px);aspect-ratio:2.2;object-fit:contain;flex:none;background:#252c2f;border-radius:4px}
 @media(max-width:600px){.vc-impeller{display:block;padding:8px}.vc-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:8px;gap:4px}.vc-levels label{display:grid;align-content:start;gap:3px;text-align:center;font-size:12px}.vc-levels label>img{width:100%;max-width:none}.vc-work-list summary{font-size:14px;gap:6px}}
+
+.native-stack .stack-pair,.character-frames{display:grid;gap:clamp(.6rem,1.4vw,1.15rem);grid-template-columns:repeat(2,minmax(0,1fr))}
+.character-frames{grid-template-columns:repeat(var(--columns,2),minmax(0,1fr))}
+.native-stack figure,.character-story figure{margin:0;min-width:0}
+.native-stack .stack-capture{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:4px;background:#292b2b;text-decoration:none}
+.native-stack .stack-capture img{width:100%;height:auto;min-width:0;display:block;object-fit:contain}
+.native-stack figcaption,.character-story figcaption{padding:.65rem .1rem;line-height:1.55;font-size:.95rem}
+.native-stack figcaption strong,.native-stack figcaption span{display:block}
+.native-stack figcaption span{margin-top:.2rem}
+.character-frames figure img{display:block;width:100%;height:auto}
+.character-story details,.native-stack details{margin:1.2rem 0;border-top:1px solid #89979766;padding:.8rem 0}
+.character-story summary,.native-stack summary{font-weight:650;cursor:pointer;padding:.35rem 0}
+.character-links,.character-next,.vc-stack-steps{display:block;margin:.55rem 0 0}
+@media(max-width:850px){.native-stack .stack-pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.character-frames{grid-template-columns:minmax(0,1fr)}.character-frames figure img{max-height:245px;object-fit:contain;background:#333}.native-stack .stack-capture{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
