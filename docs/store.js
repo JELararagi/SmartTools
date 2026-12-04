@@ -1,7 +1,7 @@
 (()=>{const bar=document.querySelector('[data-filters]');if(!bar)return;const cards=[...document.querySelectorAll('.item[data-group]:not([data-group="9"])')];function filter(group){for(const c of cards)c.hidden=group!=='all'&&c.dataset.group!==group;for(const b of bar.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.pick===group))}bar.hidden=false;bar.addEventListener('click',e=>{const b=e.target.closest('button[data-pick]');if(b)filter(b.dataset.pick)});function reveal(){const el=document.getElementById(location.hash.slice(1));if(el&&el.hidden){filter('all');el.scrollIntoView()}}window.addEventListener('hashchange',reveal);reveal()})();
 // Hash links also work with scripting disabled, when the stages read as one continuous page.
 (() => {
-  const nav = document.querySelector('.finder-nav');
+  const nav = document.querySelector('[data-production-nav]');
   if (!nav) return;
   const links = [...nav.querySelectorAll('a[href^="#"]')];
   const panels = [...document.querySelectorAll('.product-stage')];

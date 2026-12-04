@@ -107,3 +107,57 @@ main section p>img,main section p>a>img{max-width:100%;height:auto}
 .ed-guide .section .catalog article.item>div{padding:12px 14px 14px}
 @media(max-width:880px){.ed-guide .section .catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:540px){.ed-guide .section .catalog{grid-template-columns:1fr}.ed-guide .item .guide-image{max-height:200px}.collection-intro .collection-name .author-line{font-size:.72rem}.camera-notes .material-credit{font-size:.68rem}}
+
+/* Collection cover and its six linked production stages. */
+.suite-cover{background:#101b20;color:#f5f7f4;text-align:left}
+.suite-wrap{width:min(100% - clamp(32px,7vw,112px),1500px);margin-inline:auto}
+.suite-head{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:clamp(36px,7vw,122px);padding:clamp(42px,5vw,84px) 0 clamp(34px,4vw,64px)}
+.suite-identity h1{font:600 clamp(72px,7.8vw,132px)/.99 "IBM Plex Sans JP",Arial,sans-serif;letter-spacing:-.071em;color:#fafbf7;margin:0 0 13px;overflow-wrap:normal}
+.suite-tag{font-size:clamp(15px,1.27vw,21px);line-height:1.5;font-weight:600;margin:0;color:#dce8df}
+.suite-identity .author-line{color:#c2d3ce;font-size:.8rem;letter-spacing:.02em;margin-top:16px;text-decoration:none}
+.suite-identity .author-line:hover span{text-decoration:underline}
+.suite-intro h2{margin:0 0 13px;color:#f8f7f2;line-height:1.45;font-size:clamp(22px,2.2vw,37px);letter-spacing:-.035em}
+.suite-intro>p{margin:0;max-width:42em;color:#c8d3d2;font-size:clamp(14px,1.06vw,17px);line-height:1.85}
+.suite-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:22px}
+.suite-actions a{font-size:.88rem;line-height:1.4;font-weight:600;text-decoration:none}
+.suite-actions .suite-primary{padding:11px 19px;border-radius:5px;background:#dbefe3;color:#152c23}
+.suite-actions .suite-primary:hover{background:#fff}
+.suite-actions .suite-secondary{color:#f1f6f2;border-bottom:1px solid #77948a;padding:4px 0}
+.suite-explore{border-top:1px solid #39494c;padding:19px 0 clamp(30px,3.4vw,54px)}
+.suite-explore h2{margin:0 0 15px;font-weight:600;font-size:.94rem;line-height:1.4;letter-spacing:.025em;color:#e3ede8}
+.suite-nav ol{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(9px,1.15vw,20px);padding:0;margin:0}
+.suite-nav li{min-width:0;margin:0;padding:0}
+.suite-tile{height:100%;display:block;color:#f4f7f3;text-decoration:none}
+.suite-art{display:block;overflow:hidden;border-radius:4px;background:#263237;aspect-ratio:1.13;outline:1px solid #ffffff1a;outline-offset:-1px}
+.suite-art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .22s ease}
+.suite-setup .suite-art img{object-position:44% 48%}
+.suite-modeling .suite-art img{object-position:53% 53%}
+.suite-surface .suite-art img{object-position:48% 52%}
+.suite-animation .suite-art img{object-position:50% 53%}
+.suite-render .suite-art img{object-position:48% 50%}
+.suite-workflow .suite-art img{object-position:51% 49%}
+.suite-tile-heading{display:flex;align-items:baseline;justify-content:space-between;gap:4px;padding-top:12px;line-height:1.5;color:#f6f7f5}
+.suite-tile-heading strong{font-size:clamp(.81rem,1.01vw,1.08rem);font-weight:600;letter-spacing:-.025em}
+.suite-count{white-space:nowrap;font-size:.71rem;color:#b1c8be}
+.suite-tools{display:block;margin-top:4px;color:#b7c4c3;font-size:clamp(.69rem,.85vw,.83rem);line-height:1.52;overflow-wrap:break-word}
+.suite-tile:hover .suite-tile-heading strong,.suite-tile[aria-current] strong{text-decoration:underline;text-underline-offset:4px}
+.suite-tile:focus-visible,.suite-actions a:focus-visible,.suite-case a:focus-visible{outline:2px solid #36a38c;outline-offset:4px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.suite-tile:hover img{transform:scale(1.035)}}
+.suite-case{background:#e8ece5;color:#182927}
+.suite-case .suite-wrap{display:grid;grid-template-columns:1.17fr 1fr;gap:clamp(35px,5.7vw,100px);align-items:center;padding-block:clamp(45px,5vw,80px)}
+.suite-case figure{margin:0}
+.suite-case figure img{display:block;width:100%;height:auto;border-radius:3px}
+.suite-case-label{font-size:.82rem;font-weight:600;letter-spacing:.035em;color:#43594f}
+.suite-case h2{font-size:clamp(29px,3.2vw,55px);line-height:1.3;margin:15px 0;letter-spacing:-.055em;color:inherit}
+.suite-case p{line-height:1.75;margin-block:0 14px}
+.suite-case ol{margin:18px 0 0;padding:0;list-style:none;border-bottom:1px solid #b9c8bb}
+.suite-case li{margin:0;border-top:1px solid #b9c8bb}
+.suite-case a{display:grid;grid-template-columns:minmax(110px,.65fr) 1.5fr;gap:12px;color:inherit;text-decoration:none;align-items:baseline;padding:12px 1px}
+.suite-case a:hover strong{text-decoration:underline}
+.suite-case a span{font-size:.87rem;line-height:1.65}
+@media(min-width:1051px) and (max-width:1280px){.suite-count{font-size:.68rem}.suite-tile-heading{align-items:start;flex-wrap:wrap}.suite-art{aspect-ratio:1.05}}
+@media(max-width:1050px){.suite-nav ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 14px}.suite-art{aspect-ratio:1.95}.suite-tile-heading strong{font-size:.96rem}.suite-tools{font-size:.77rem}.suite-case .suite-wrap{gap:26px}.suite-case a{grid-template-columns:1fr;gap:2px}}
+@media(max-width:730px){.suite-head{grid-template-columns:1fr;gap:19px;padding:27px 0 23px}.suite-identity h1{font-size:clamp(58px,12vw,84px);margin-bottom:6px}.suite-tag{font-size:.98rem}.suite-identity .author-line{margin-top:8px}.suite-intro h2{font-size:1.26rem;margin:0 0 5px}.suite-intro>p{font-size:.86rem;line-height:1.72}.suite-actions{margin-top:12px;gap:16px}.suite-actions a{font-size:.8rem}.suite-actions .suite-primary{padding:9px 13px}.suite-explore{padding-top:14px}.suite-explore h2{font-size:.84rem;margin-bottom:10px}.suite-case .suite-wrap{grid-template-columns:1fr}.suite-case h2{margin:7px 0}.suite-case a{grid-template-columns:minmax(104px,.7fr) 1.4fr}}
+@media(max-width:599px){.suite-nav ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}.suite-art{aspect-ratio:1.66}.suite-tile-heading{padding-top:6px}.suite-tile-heading strong{font-size:.81rem}.suite-tools{font-size:.67rem;margin-top:2px}.suite-count{font-size:.65rem}}
+@media(max-width:365px){.suite-wrap{width:calc(100% - 24px)}.suite-tile-heading{flex-wrap:wrap;gap:0 4px}.suite-case a{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.suite-art img{transition:none}}
