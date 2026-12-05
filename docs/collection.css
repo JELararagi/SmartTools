@@ -170,3 +170,22 @@
 .retail-work .retail-section-title{flex-wrap:wrap}
 @media(max-width:600px){.look-frames figcaption{font-size:.79rem}.look-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .65rem}.look-grid strong{font-size:.88rem}.look-study{grid-column:1/-1}.look-stack{align-items:start}.look-study>p{font-size:.91rem}.look-manual{gap:.7rem}}
 
+
+.workflow-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;min-width:0;align-self:center}
+.workflow-overview a{display:grid;grid-template-rows:auto 1fr;overflow:hidden;min-width:0;border:1px solid #414557;border-radius:5px;background:#232635;color:#f6f7fa;text-decoration:none}
+.workflow-overview img{width:100%;height:auto;aspect-ratio:2.45;display:block;object-fit:cover}
+.workflow-overview span{display:flex;align-items:center;padding:.52em .65em;font-weight:600;font-size:clamp(.78rem,1vw,.94rem);line-height:1.4;overflow-wrap:normal}
+.workflow-overview a:hover,.workflow-overview a:focus-visible{border-color:#bfc9ff;background:#303548}
+@media(max-width:660px){.workflow-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.workflow-overview img{aspect-ratio:3}.workflow-overview span{font-size:.86rem}}
+@media(prefers-reduced-motion:no-preference){.workflow-overview a{transition:background-color .15s,border-color .15s}}
+
+.compare-key{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:3px}
+.compare-key span{background:#242732;color:#f6f7fa;text-align:center;padding:.45rem .22rem;font:600 clamp(.75rem,1.3vw,.95rem)/1.4 var(--st-font);border-radius:4px 4px 0 0}
+.st-recording:has(.compare-key) video{border-radius:0 0 4px 4px}
+.compare-originals h4{margin:1rem 0 .4rem}.compare-originals ol{margin:0 0 .75rem}
+
+.st-recording figcaption>strong{display:block;margin-top:.6em;color:#252a35;font-size:.95rem}
+.compare-counts{display:flex;flex-wrap:wrap;gap:.2em 1.3em;color:#35394a;font-weight:600}
+
+.compare-original-links{display:flex;flex-wrap:wrap;gap:.35em 1.3em;margin-top:.5em}
+.compare-original-links a{text-decoration:underline;text-underline-offset:.18em}
