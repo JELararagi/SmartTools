@@ -55,3 +55,66 @@
 .feature-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}.feature-controls a{border-top:1px solid #aebdb7;color:inherit;text-decoration:none;padding:12px 0;line-height:1.65}.feature-controls a:hover b{text-decoration:underline}.feature-controls span,.feature-controls b{display:block}.feature-controls span{font-size:14px;margin-top:4px}@media(max-width:650px){.feature-controls{grid-template-columns:1fr;gap:2px}}
 
 .archive-jumps{display:flex;flex-wrap:wrap;gap:8px 24px;border-block:1px solid #c6d0cb;padding:13px 0;margin:12px 0 24px}.archive-jumps a{color:#203b33;text-decoration:none;font-size:14px}.archive-jumps b{font-size:12px;margin-inline-start:4px}.archive-jumps a:hover{text-decoration:underline}
+
+/* Worked examples shared by the storefront, archive and individual walkthroughs. */
+.workflow-card{margin:0;padding:0;min-width:0;border:0;background:transparent;color:#1b292a}
+.workflow-card>a{display:flex;height:100%;flex-direction:column;color:inherit;text-decoration:none}
+.workflow-card>a>img{display:block;width:100%;height:auto;aspect-ratio:900/548;object-fit:contain;border-radius:5px}
+.workflow-copy{display:flex;flex:1;flex-direction:column;padding:14px 0 0}
+.workflow-copy small{font-size:.76rem;font-weight:600;line-height:1.65;color:#45605a}
+.workflow-copy h3{font-size:clamp(1.13rem,1.55vw,1.48rem);line-height:1.5;letter-spacing:-.025em;margin:5px 0 7px;color:#172529}
+.workflow-copy p{font-size:.92rem;line-height:1.7;margin:0 0 14px;color:#445450}
+.workflow-copy footer{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex-wrap:wrap;margin:auto 0 0;padding:10px 0 0;border:0;border-top:1px solid #bccbc5;background:transparent;text-align:left}
+.workflow-copy footer span,.workflow-copy footer i{font:600 .78rem/1.6 "IBM Plex Sans JP",system-ui,sans-serif;color:#294940}
+.workflow-copy footer b{margin-inline-start:.6em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.workflow-copy footer i{white-space:nowrap}
+.workflow-card>a:hover h3,.workflow-card>a:focus-visible h3{text-decoration:underline;text-underline-offset:.16em}
+.viewport-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,34px);margin:22px 0 30px}
+.viewport-pair .viewport-proof{min-width:0;margin:0;padding:0;border:0}
+.viewport-proof h3{font-size:clamp(1.1rem,2vw,1.45rem);line-height:1.5;margin:0 0 12px}
+.viewport-proof fieldset{border:0;margin:0;padding:0;min-width:0}
+.workflow-sr,.viewport-proof input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.viewport-proof label{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:4px 13px;margin-right:5px;border:1px solid #9aaba4;cursor:pointer;border-radius:3px;color:#223c34;background:#fafcf9;font-size:.88rem}
+.viewport-proof input:checked+label{background:#21443c;color:#fff;border-color:#21443c}
+.viewport-proof input:focus-visible+label{outline:3px solid #2079a0;outline-offset:2px}
+.viewport-proof .viewport-shot{display:none;position:relative;overflow:hidden;aspect-ratio:1.52;margin-top:10px;background:#393a3a;border-radius:4px}
+.viewport-proof input[value="0"]:checked~.state-0,.viewport-proof input[value="2"]:checked~.state-2{display:block}
+.viewport-proof .viewport-shot img{display:block;position:absolute;max-width:none;width:202%;height:auto;left:-52%;top:-38%;margin:0}
+.viewport-proof.edges .viewport-shot img{width:167%;left:-34%;top:-30%}
+.viewport-proof p{font-size:.91rem;line-height:1.7;margin:10px 0 5px}
+.viewport-proof>a,.workflow-extras>summary{font-weight:600;text-underline-offset:3px}
+.workflow-extras{margin:28px 0;border-block:1px solid #bccbc5;padding:16px 0}
+.workflow-extras>summary{cursor:pointer}
+#example-products{scroll-margin-top:5em}
+@media(max-width:740px){.viewport-pair{grid-template-columns:1fr;gap:28px}.workflow-copy h3{font-size:1.15rem}}
+@media(max-width:620px){.collection-grid:has(.workflow-card){grid-template-columns:1fr}.workflow-copy{padding-top:10px}.collection-grid .workflow-card{margin-bottom:8px}}
+
+.finished-card{display:flex;flex-direction:column}
+.finished-card>a>div{padding-bottom:9px}
+.finished-card>a>div>p{font-size:.89rem;line-height:1.72;margin:.4rem 0 0;color:#455852}
+.finished-card .kit-line{margin-top:auto;padding-top:9px;border-top:1px solid #c7d1cd}
+.finished-card .kit-line>a{display:inline-flex;align-items:baseline;gap:.42em;font-weight:600;color:#234d43;font-size:.82rem;text-underline-offset:3px}
+.finished-card .kit-line>a:hover{text-decoration:underline}
+.finished-card .kit-line small{display:block;line-height:1.6;margin-top:3px;font-size:.76rem;color:#495b55}
+.project-kit{margin:clamp(28px,5vw,60px) 0;padding:clamp(20px,3vw,32px);background:#eff3ef;border:1px solid #c6d4cb;border-radius:6px;color:#20332b}
+.project-kit h2{margin:0;font-size:clamp(1.25rem,2.5vw,1.8rem)}
+.project-kit p{margin:.45rem 0 1rem}
+.project-kit ul{display:grid;padding:0;margin:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:1rem;list-style:none}
+.project-kit li{min-width:0;border-top:1px solid #afc1b6;padding:9px 0 0}
+.project-kit li a,.kit-asset a{font-weight:650;color:#174f41;text-decoration:underline;text-underline-offset:3px}
+.project-kit li span{display:block;margin-top:4px;font-size:.86rem}
+.project-kit .kit-asset{margin:18px 0 0}
+.project-operation{margin:24px 0}
+.project-operation a{display:grid;grid-template-columns:minmax(160px, min(34%,330px)) 1fr;gap:clamp(14px,3vw,34px);align-items:center;color:#19332f;text-decoration:none}
+.project-operation img{display:block;width:100%;height:auto;border-radius:4px}
+.project-operation a>div>*{display:block}.project-operation strong{font-size:clamp(1.1rem,2.2vw,1.65rem);line-height:1.5;margin:5px 0}
+.project-operation small,.project-operation span{font-size:.84rem;color:#38574d}.project-operation a:hover strong{text-decoration:underline}
+@media(max-width:620px){.project-operation a{grid-template-columns:1fr}.collection-grid:has(.finished-card){grid-template-columns:1fr}}
+
+.project-frames{margin:clamp(25px,4vw,45px) 0}
+.project-frames>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(15px,3vw,32px)}
+.project-frames figure{margin:0}
+.project-frames img{display:block;width:100%;height:auto;border-radius:4px}
+.project-frames figcaption{margin:.6rem 0 0}.project-frames p{line-height:1.75}
+.kit-extra{margin-top:1.2rem}.kit-extra p{margin:.3rem 0 0}
+@media(max-width:620px){.project-frames>div{grid-template-columns:1fr}}

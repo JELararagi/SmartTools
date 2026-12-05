@@ -47,7 +47,7 @@
   reveal();
 })();
 
-(()=>{function reveal(){let target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!target)return;let parent=target;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}if(target.id.startsWith('buy-')){let detail=target.querySelector('details');if(detail)detail.open=true}}function start(){reveal();window.addEventListener('hashchange',reveal);const select=document.getElementById('pick-tool');if(!select)return;const box=select.closest('.archive-picker'),groups=[...document.querySelectorAll('.study-group')],cards=[...document.querySelectorAll('[data-roles]')],rows=[...document.querySelectorAll('[data-study]')];if(!box)return;box.hidden=false;function filter(){const pid=select.value;for(const el of cards)el.hidden=!!pid&&!el.dataset.roles.split(' ').includes(pid);for(const el of rows){el.hidden=!!pid&&el.dataset.study!==pid;if(pid)el.open=!el.hidden}for(const group of groups){group.hidden=!!pid&&!group.querySelector('[data-study]:not([hidden])');if(pid)group.open=!group.hidden}const n=cards.filter(el=>!el.hidden).length;document.getElementById('matches').textContent=document.documentElement.lang==='en'?n+' projects and workflows':n+'件の作品・使用例'}select.addEventListener('change',filter);filter()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()})();
+(()=>{function reveal(){let target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!target)return;let parent=target;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}if(target.id.startsWith('buy-')){let detail=target.querySelector('details');if(detail)detail.open=true}}function start(){reveal();window.addEventListener('hashchange',reveal);const select=document.getElementById('pick-tool');if(!select)return;const box=select.closest('.archive-picker'),groups=[...document.querySelectorAll('.study-group')],cards=[...document.querySelectorAll('[data-roles]')],rows=[...document.querySelectorAll('[data-study]')];if(!box)return;box.hidden=false;function filter(){const pid=select.value;for(const el of cards)el.hidden=!!pid&&!el.dataset.roles.split(' ').includes(pid);for(const el of rows){el.hidden=!!pid&&el.dataset.study!==pid;if(pid)el.open=!el.hidden}for(const group of groups){group.hidden=!!pid&&!group.querySelector('[data-study]:not([hidden])');if(pid)group.open=!group.hidden}const n=cards.filter(el=>!el.hidden).length;document.getElementById('matches').textContent=document.documentElement.lang==='en'?n+' projects':n+'件の作品'}select.addEventListener('change',filter);filter()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()})();
 document.addEventListener('input', (event) => {
   const slider = event.target.closest('.ev-loupe input[type="range"]');
   if (slider) slider.closest('.ev-loupe').querySelector('.ev-compare').style.setProperty('--edge', slider.value + '%');
@@ -70,3 +70,15 @@ document.addEventListener('click', async event => {
     button.textContent = english ? 'Selection ready · Ctrl+C / ⌘C' : '全文を選択しました · Ctrl+C / ⌘C';
   }
 });
+
+/* Existing bookmarks for operation guides now resolve to the reference library. */
+(() => {
+  if (!document.getElementById('finished-works')) return;
+  function openControlGuide() {
+    if (/^#(?:study-[A-Za-z0-9]+|workflow-examples|tool-examples)$/.test(location.hash)) {
+      location.replace('uses.html' + location.hash);
+    }
+  }
+  window.addEventListener('hashchange', openControlGuide);
+  openControlGuide();
+})();
