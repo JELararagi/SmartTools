@@ -1,5 +1,5 @@
 @font-face{font-family:"Instrument Sans";src:url("type/instrument-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}
-:root{--st-font:"Instrument Sans","Plex JP","Hiragino Sans","Yu Gothic UI",sans-serif;--st-night:#141a1b;--st-ink:#17201d;--st-muted:#505b56;--st-blue:#21634a;--st-ice:#acf4ce;--st-line:#d9dedb;--ed-font:var(--st-font);--ed-link:#215c47;--ed-rule:var(--st-line);--ed-ink:var(--st-ink);--ed-mark:var(--st-blue);--ed-paper:#fff;--ed-tint:#f0f4f1;--ed-muted:var(--st-muted)}
+:root{--st-font:"Instrument Sans","Plex JP","Hiragino Sans","Yu Gothic UI",sans-serif;--st-night:#141a1b;--st-ink:#17201d;--st-muted:#505b56;--st-blue:#21634a;--st-ice:#acf4ce;--st-line:#d9dedb;--ed-font:var(--st-font);--ed-link:#215c47;--ed-rule:var(--st-line);--ed-ink:var(--st-ink);--ed-mark:var(--st-blue);--ed-paper:#ffffff;--ed-tint:#f0f4f1;--ed-muted:var(--st-muted)}
 body,.ed-header,.ed-footer,.work-story,.retail-home,.collection-archive,.ed-guide,.ed-doc{font-family:var(--st-font)}
 .ed-header,.ed-footer{color:#fafaff;background:var(--st-night);border-color:#363945}
 .ed-header .ed-frame{min-height:60px}
@@ -19,6 +19,7 @@ body,.ed-header,.ed-footer,.work-story,.retail-home,.collection-archive,.ed-guid
 .retail-title h1{font-size:clamp(67px,7.8vw,127px);line-height:.99;color:white;margin:0 0 .18em}
 .retail-title h2{font-family:var(--st-font);font-weight:600;font-size:clamp(20px,1.8vw,29px);max-width:23em;letter-spacing:-.045em;color:#fff;line-height:1.45}
 .retail-title>p{color:#c7cbd8;font-size:clamp(14px,1.1vw,17px);line-height:1.75}
+@media(min-width:1100px){.retail-home .retail-mast{grid-template-columns:minmax(0,1fr) minmax(0,1.618034fr);column-gap:clamp(34px,3.82vw,55px)}}
 .retail-title h2>span{display:inline-block}.retail-home .retail-primary{background:var(--st-ice);color:#14271e;border:none;border-radius:5px;padding:.75em 1.05em}
 .retail-home .retail-example-jump,.retail-home .author-line{color:#eef0ff}
 .retail-home .retail-primary:hover{background:white;color:#10152e}
