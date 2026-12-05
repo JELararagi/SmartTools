@@ -47,7 +47,37 @@
   reveal();
 })();
 
-(()=>{function reveal(){let target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!target)return;let parent=target;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}if(target.id.startsWith('buy-')){let detail=target.querySelector('details');if(detail)detail.open=true}}function start(){reveal();window.addEventListener('hashchange',reveal);const select=document.getElementById('pick-tool');if(!select)return;const box=select.closest('.archive-picker'),groups=[...document.querySelectorAll('.study-group')],cards=[...document.querySelectorAll('[data-roles]')],rows=[...document.querySelectorAll('[data-study]')];if(!box)return;box.hidden=false;function filter(){const pid=select.value;for(const el of cards)el.hidden=!!pid&&!el.dataset.roles.split(' ').includes(pid);for(const el of rows){el.hidden=!!pid&&el.dataset.study!==pid;if(pid)el.open=!el.hidden}for(const group of groups){group.hidden=!!pid&&!group.querySelector('[data-study]:not([hidden])');if(pid)group.open=!group.hidden}const n=cards.filter(el=>!el.hidden).length;document.getElementById('matches').textContent=document.documentElement.lang==='en'?n+' projects':n+'件の作品'}select.addEventListener('change',filter);filter()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()})();
+(()=>{function reveal(){let target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!target)return;let parent=target;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}if(target.id.startsWith('buy-')){let detail=target.querySelector('details');if(detail)detail.open=true}}function start(){reveal();window.addEventListener('hashchange',reveal);const select=document.getElementById('pick-tool');if(!select)return;const box=select.closest('.archive-picker'),groups=[...document.querySelectorAll('.study-group')],cards=[...document.querySelectorAll('[data-roles]')],rows=[...document.querySelectorAll('[data-study]')];if(!box)return;box.hidden=false;function filter(){const pid=select.value;for(const el of cards)el.hidden=!!pid&&!el.dataset.roles.split(' ').includes(pid);for(const el of rows){el.hidden=!!pid&&el.dataset.study!==pid;if(pid)el.open=!el.hidden}for(const group of groups){group.hidden=!!pid&&!group.querySelector('[data-study]:not([hidden])');if(pid)group.open=!group.hidden}const n=cards.filter(el=>!el.hidden).length;document.getElementById('matches').textContent=document.documentElement.lang==='en'?n+' projects':n+'件の作品'}const param=new URLSearchParams(location.search).get('tool');
+if(param && [...select.options].some(option=>option.value===param))select.value=param;
+function workLinks(){
+  const id=select.value;
+  for(const card of cards){
+    const kit=card.querySelector('.kit-line');
+    if(!kit)continue;
+    const old=kit.querySelector('.work-use-link');
+    if(old)old.remove();
+    const caption=card.querySelector('h3 + p');
+    if(caption && card.dataset.useCopy){
+      if(caption.dataset.original===undefined)caption.dataset.original=caption.textContent;
+      const examples=JSON.parse(card.dataset.useCopy);
+      caption.textContent=examples[id]||caption.dataset.original;
+    }
+    if(!id||card.hidden)continue;
+    const link=document.createElement('a');
+    link.className='work-use-link';
+    link.href=card.querySelector('a').getAttribute('href')+'#part-'+id;
+    const name=select.selectedOptions[0].textContent.trim();
+    link.textContent=document.documentElement.lang==='en'?'See '+name+' in this project →':name+' を使った工程を見る →';
+    kit.append(link);
+  }
+}
+select.addEventListener('change',()=>{
+  filter();workLinks();
+  const url=new URL(location.href);
+  if(select.value)url.searchParams.set('tool',select.value);else url.searchParams.delete('tool');
+  history.replaceState(null,'',url);
+});
+filter();workLinks()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()})();
 document.addEventListener('input', (event) => {
   const slider = event.target.closest('.ev-loupe input[type="range"]');
   if (slider) slider.closest('.ev-loupe').querySelector('.ev-compare').style.setProperty('--edge', slider.value + '%');

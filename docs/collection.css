@@ -118,3 +118,22 @@
 .project-frames figcaption{margin:.6rem 0 0}.project-frames p{line-height:1.75}
 .kit-extra{margin-top:1.2rem}.kit-extra p{margin:.3rem 0 0}
 @media(max-width:620px){.project-frames>div{grid-template-columns:1fr}}
+
+.project-kit .kit-jump,.finished-card .kit-line .work-use-link{display:block;width:fit-content;margin-top:.45rem;font-size:.83rem}
+.project-kit .kit-extra{padding-top:1.1rem;margin-top:1.25rem;border-top:1px solid #b8cabe}
+.project-kit .kit-extra h3{font-size:1rem;margin:0 0 .65rem}
+.practice-step{margin:clamp(2rem,5vw,5rem) 0;max-width:76rem;scroll-margin-top:5rem}
+.practice-step>small{font-weight:650;color:#416251}
+.practice-step h2{margin:.35rem 0 1rem;line-height:1.35}
+.practice-step>p,.practice-step ol{max-width:78ch;line-height:1.8}
+.practice-step ol{padding-inline-start:1.5em}
+.practice-step li{padding:.2em 0}
+.practice-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin:1.5rem 0}
+.practice-figures figure{margin:0;min-width:0}
+.practice-figures figure:first-child:nth-last-child(3){grid-column:1/-1;max-width:610px}
+.practice-figures img{width:100%;height:auto;display:block;border-radius:5px}
+.practice-figures figcaption{margin-top:.45rem;font-size:.9rem;line-height:1.5}
+.practice-step .practice-links{display:flex;gap:1.25rem;flex-wrap:wrap}
+.practice-step table{border-collapse:collapse}
+.practice-step th,.practice-step td{padding:.5rem 1rem .5rem 0;text-align:start;border-bottom:1px solid #c7d4cb}
+@media(max-width:620px){.practice-figures{grid-template-columns:1fr}.practice-figures figure:first-child:nth-last-child(3){max-width:none}}
