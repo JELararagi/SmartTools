@@ -86,3 +86,9 @@
 .artwork-lesson .lesson-checkpoint {width:min(100%,40rem);margin:1.15rem 0 1.65rem;}
 .lesson-checkpoint img {display:block;width:100%;height:auto;border-radius:.45rem;}
 .lesson-checkpoint figcaption {font-size:.88rem;line-height:1.55;margin-top:.55rem;}
+
+.work-story,.ev-story,.collection-archive{--work-link:var(--st-blue,#3e4ed6);background:#fbfbfe;color:var(--st-ink,#161923);font-family:var(--st-font,system-ui)}
+.work-story .work-back,.ev-wrap .ev-link,.ev-products a{color:var(--st-blue,#3e4ed6)}
+.work-story .project-kit,.ev-story .ev-check,.work-story .project-operation{background:#f2f3fa;border-color:#d9dbe5;border-radius:5px}
+.work-story .work-section,.work-story .work-intro,.ev-story .ev-head{border-color:#d9dbe5}
+.work-story .work-section h2,.ev-story h1,.ev-story h2{letter-spacing:-.035em;color:#191d2b}
