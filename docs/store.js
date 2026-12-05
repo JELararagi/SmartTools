@@ -51,21 +51,41 @@
 if(param && [...select.options].some(option=>option.value===param))select.value=param;
 function workLinks(){
   const id=select.value;
+  const grid=document.getElementById('finished-works');
+  if(grid && cards.length){
+    const ordered=id?[...cards].sort((a,b)=>Number(!!JSON.parse(b.dataset.lookOptions||'{}')[id]?.primary)-Number(!!JSON.parse(a.dataset.lookOptions||'{}')[id]?.primary)):cards;
+    for(const card of ordered) if(card.parentElement===grid)grid.append(card);
+  }
   for(const card of cards){
     const kit=card.querySelector('.kit-line');
     if(!kit)continue;
+    const imageLink=card.querySelector(':scope > a');
+    const image=imageLink.querySelector('img');
+    if (!card.dataset.baseHref) {
+      card.dataset.baseHref=imageLink.getAttribute('href');
+      image.dataset.originalSrc=image.getAttribute('src');
+      image.dataset.originalAlt=image.alt;
+    }
+    const look=JSON.parse(card.dataset.lookOptions||'{}')[id];
+    const base=card.dataset.baseHref;
+    const visibleMatch=id && !card.hidden;
+    const src=visibleMatch?(look?.image||card.dataset.workImage):image.dataset.originalSrc;
+    if (src && image.getAttribute('src')!==src) image.setAttribute('src',src);
+    image.alt=visibleMatch?(look?.alt||card.querySelector('h3').textContent):image.dataset.originalAlt;
+    imageLink.setAttribute('href',visibleMatch?base+'#part-'+id:base);
+    card.style.order=visibleMatch && look?.primary?'-1':'';
     const old=kit.querySelector('.work-use-link');
     if(old)old.remove();
     const caption=card.querySelector('h3 + p');
     if(caption && card.dataset.useCopy){
       if(caption.dataset.original===undefined)caption.dataset.original=caption.textContent;
       const examples=JSON.parse(card.dataset.useCopy);
-      caption.textContent=examples[id]||caption.dataset.original;
+      caption.textContent=look?.alt||examples[id]||caption.dataset.original;
     }
     if(!id||card.hidden)continue;
     const link=document.createElement('a');
     link.className='work-use-link';
-    link.href=card.querySelector('a').getAttribute('href')+'#part-'+id;
+    link.href=base+'#part-'+id;
     const name=select.selectedOptions[0].textContent.trim();
     link.textContent=document.documentElement.lang==='en'?'See '+name+' in this project →':name+' を使った工程を見る →';
     kit.append(link);
