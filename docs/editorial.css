@@ -97,3 +97,5 @@ main .ed-cover .ed-example{grid-column:2;grid-row:1 / span 6;align-self:center;m
 .ed-doc .bhr-example .bhr-steps {grid-template-columns:minmax(0, 1fr);}
 .ed-doc .bhr-example .bhr-step,
 .ed-doc .bhr-example .bhr-step > * {min-width:0;}
+
+.keymap-captures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),300px));gap:1rem;align-items:start}.keymap-captures figure{margin:0}.keymap-captures img{display:block;width:100%;height:auto}.keymap-captures figcaption{margin-top:.5rem}
