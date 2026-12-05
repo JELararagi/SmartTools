@@ -75,7 +75,7 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <link rel="alternate" hreflang="en" href="en/install.html">
 <link rel="alternate" hreflang="x-default" href="en/install.html">
 <style>.launchbar{background:var(--accent);color:var(--bg);text-align:center;padding:8px 16px;font-size:.95em;line-height:1.6}.launchbar p{margin:0}.launchbar a{color:var(--bg);font-weight:bold}.btn{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:.92em;line-height:1.6;white-space:nowrap}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}button.btn{font-family:inherit;background:var(--card);color:var(--fg);cursor:pointer}.btn.off,button.btn[disabled]{color:var(--muted);border-style:dashed;cursor:not-allowed}.foot p+p{margin-top:.4em}</style>
-<link rel="stylesheet" href="collection-docs.css"><link rel="stylesheet" href="editorial.css?v=9e3f4c4bf571"><meta property="og:type" content="website"><meta property="og:site_name" content="SmartTools"><meta property="og:title" content="SmartTools の入れ方 | SmartTools"><meta property="og:description" content="ファイル名で手順が決まります。製品の ZIP はそのまま入れ、解説付きのダウンロード一式は一度展開します。導入時のインターネット接続は不要です。"><meta property="og:url" content="https://jelararagi.github.io/SmartTools/install.html"><meta property="og:image" content="https://jelararagi.github.io/SmartTools/share/collection.jpg?v=9a500d6dd504"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><html><head><link rel="stylesheet" href="presentation.css"></head></html><meta name="author" content="蘭ジェル（JELararagi）"><link rel="icon" type="image/svg+xml" href="brand-icon.svg?v=8b6315703cc6"><link rel="stylesheet" href="brand.css?v=589df4b86573"></head>
+<link rel="stylesheet" href="collection-docs.css"><link rel="stylesheet" href="editorial.css?v=9e3f4c4bf571"><meta property="og:type" content="website"><meta property="og:site_name" content="SmartTools"><meta property="og:title" content="SmartTools の入れ方 | SmartTools"><meta property="og:description" content="ファイル名で手順が決まります。製品の ZIP はそのまま入れ、解説付きのダウンロード一式は一度展開します。導入時のインターネット接続は不要です。"><meta property="og:url" content="https://jelararagi.github.io/SmartTools/install.html"><meta property="og:image" content="https://jelararagi.github.io/SmartTools/share/collection.jpg?v=281d920884f9"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><html><head><link rel="stylesheet" href="presentation.css"></head></html><meta name="author" content="蘭ジェル（JELararagi）"><link rel="icon" type="image/svg+xml" href="brand-icon.svg?v=8b6315703cc6"><link rel="stylesheet" href="brand.css?v=589df4b86573"></head>
 <body class="ed-doc"><header class="ed-header"><div class="ed-frame"><a class="ed-brand" href="index.html"><img src="brand-lockup.svg?v=8b6315703cc6" width="322" height="56" alt="SmartTools"></a><nav aria-label="サイト内の移動"><a href="index.html#all-products">製品</a><a href="projects/index.html">制作例</a><a href="pricing.html">価格</a><a href="guide.html">マニュアル</a><a href="en/install.html" class="ed-language" hreflang="en">EN</a></nav></div></header><main>
 <header class="cover"><p class="kicker">SmartTools</p><h1>SmartTools の入れ方</h1>
 <p class="sub">Blender 5.0.0 以上 ／ 個別アドオンの導入</p>
@@ -88,7 +88,7 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <h3 id="download-bundle">どちらの ZIP を選べばいい？</h3>
 <dl><dt><strong>ファイル名が <code>-download.zip</code> で終わる場合</strong></dt><dd>外側の ZIP を一度だけ展開します。セットを購入した場合は、次に各製品のフォルダーを開きます。「ディスクからインストール」で、その中にある製品名と版番号の ZIP を選びます。</dd>
 <dt><strong>製品名と版番号の ZIP を直接入手した場合</strong></dt><dd>展開せず、その ZIP を Blender に指定します。製品名と版番号の ZIP を個別に購入した場合はこちらです。</dd></dl>
-<details><summary>Smart Composite Suite 1.0.0 でファイルの見分け方を見る</summary>
+<details><summary>SmartTools Composite 1.0.0 でファイルの見分け方を見る</summary>
 <pre style="overflow-x:auto"><code>SmartComposite_1.0.0-download.zip  ← 一度だけ展開
 ├─ SmartComposite_1.0.0.zip        ← Blender で選択
 ├─ help/ja/index.html              ← ブラウザーで読む
@@ -112,30 +112,30 @@ dl.faq dd,dl.gloss dd{margin:.2em 0 0 1.2em}
 <ul><li>画面を日本語にする：<a href="manuals/overview/index.html#s4">全体仕様書 4 章</a></li>
 <li>N パネルと「？」ヘルプの使い方：<a href="manuals/overview/index.html#s5">全体仕様書 5 章</a></li>
 <li>SmartTools 全体を管理する（Smart Tools Manager）：<a href="manuals/overview/index.html#s6">全体仕様書 6 章</a>・<a href="manuals/SmartToolsManager/index.html">Smart Tools Manager の解説書</a></li></ul>
-<p>Blender のエクステンションは、ファイル・ネットワーク・カメラなどを使う時、その「権限」を申告します。インストールの時に Blender が表示します。ネットワークとカメラを申告しているのは Smart Shapekey Suite だけです（manifest の記載：ネットワーク：Download Face Tracker packages only when explicitly requested／カメラ：Read webcam video only while Face Tracker is explicitly running）。</p>
+<p>Blender のエクステンションは、ファイル・ネットワーク・カメラなどを使う時、その「権限」を申告します。インストールの時に Blender が表示します。ネットワークとカメラを申告しているのは SmartTools Shapekey だけです（manifest の記載：ネットワーク：Download Face Tracker packages only when explicitly requested／カメラ：Read webcam video only while Face Tracker is explicitly running）。</p>
 <div class="tablewrap"><table><thead><tr><th>アドオン</th><th>申告している権限</th></tr></thead><tbody>
 <tr><td><b>Smart Tools Manager</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Geometry Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Modeling Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Modifier Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Sculpt Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Transform Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Node Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Paint Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Shader Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart UV Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Animation Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Cloth Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Rig Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Selector Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Shapekey Suite</b></td><td>ファイル・ネットワーク・カメラ</td></tr>
-<tr><td><b>Smart CamLight Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Composite Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Render Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart File Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart ID Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Overlay Suite</b></td><td>ファイル</td></tr>
-<tr><td><b>Smart Workspace Suite</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Geometry</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Modeling</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Modifier</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Sculpt</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Transform</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Node</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Paint</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Shader</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools UV</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Animation</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Cloth</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Rig</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Selector</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Shapekey</b></td><td>ファイル・ネットワーク・カメラ</td></tr>
+<tr><td><b>SmartTools CamLight</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Composite</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Render</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools File</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools ID</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Overlay</b></td><td>ファイル</td></tr>
+<tr><td><b>SmartTools Workspace</b></td><td>ファイル</td></tr>
 <tr><td><b>キーマップマネージャー</b></td><td>なし</td></tr>
 </tbody></table></div>
 <h2 id="trouble">困った時</h2>
