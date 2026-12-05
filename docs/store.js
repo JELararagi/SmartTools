@@ -67,12 +67,13 @@ function workLinks(){
       image.dataset.originalAlt=image.alt;
     }
     const look=JSON.parse(card.dataset.lookOptions||'{}')[id];
-    const base=card.dataset.baseHref;
+    const originalHref=card.dataset.baseHref;
+    const base=originalHref.split("#")[0];
     const visibleMatch=id && !card.hidden;
     const src=visibleMatch?(look?.image||card.dataset.workImage):image.dataset.originalSrc;
     if (src && image.getAttribute('src')!==src) image.setAttribute('src',src);
     image.alt=visibleMatch?(look?.alt||card.querySelector('h3').textContent):image.dataset.originalAlt;
-    imageLink.setAttribute('href',visibleMatch?base+'#part-'+id:base);
+    imageLink.setAttribute('href',visibleMatch?base+'#part-'+id:originalHref);
     card.style.order=visibleMatch && look?.primary?'-1':'';
     const old=kit.querySelector('.work-use-link');
     if(old)old.remove();
