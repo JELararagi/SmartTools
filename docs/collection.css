@@ -189,3 +189,6 @@
 
 .compare-original-links{display:flex;flex-wrap:wrap;gap:.35em 1.3em;margin-top:.5em}
 .compare-original-links a{text-decoration:underline;text-underline-offset:.18em}
+
+.capture-links{display:flex;flex-wrap:wrap;gap:.2rem 1rem;align-items:baseline}
+.capture-links strong{flex-basis:100%}.capture-links a{text-decoration:underline;text-underline-offset:.18em}
